@@ -71,7 +71,7 @@ jobs:
           mkdir -p quantumultx
           mkdir -p loon
           mkdir -p egern
-          mkdir -p push
+          mkdir -p ruleset
 
       - name: Download meta ruleset
         run: |
@@ -800,34 +800,36 @@ jobs:
               }' "$file" > "surge/$(basename "$file")"
           done
 
-      - name: Move files to push directory
+      - name: Move files to ruleset directory
         run: |
-          cp -r singbox/ push/
-          cp -r meta/ push/
-          cp -r stash/ push/
-          cp -r surge/ push/
-          cp -r shadowrocket/ push/
-          cp -r quantumultx/ push/
-          cp -r loon/ push/
-          cp -r egern/ push/
+          rm -rf ruleset
+          mkdir -p ruleset
+          cp -r singbox/ ruleset/
+          cp -r meta/ ruleset/
+          cp -r stash/ ruleset/
+          cp -r surge/ ruleset/
+          cp -r shadowrocket/ ruleset/
+          cp -r quantumultx/ ruleset/
+          cp -r loon/ ruleset/
+          cp -r egern/ ruleset/
 
-      - name: Git push assets to "ruleset" branch
+      - name: Git push assets to "main" branch
         run: |
-          cd push || exit 1
-          git init
           git config --local user.name "github-actions[bot]"
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b ruleset
-          git add .
-          git commit -m "Auto Update Ruleset ${update_version}"
-          git remote add origin "https://${{ github.actor }}:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}"
-          git push -f origin ruleset
+          git add ruleset
+          if git diff --cached --quiet; then
+              echo "No changes to commit"
+          else
+              git commit -m "Auto Update Ruleset ${update_version}"
+              git push origin HEAD:main
+          fi
 
       - name: Purge jsdelivr CDN
         run: |
-          cd push || exit 1
-          for file in $(ls); do
-              curl -i "https://purge.jsdelivr.net/gh/${{ github.repository }}@ruleset/${file}"
+          for dir in ruleset/*/; do
+              dir="${dir%/}"
+              curl -i "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/${dir}"
           done
 
       - name: Delete old workflow runs
