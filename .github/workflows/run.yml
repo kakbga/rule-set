@@ -5,7 +5,7 @@ on:
     - cron: "30 23 * * *"
   push:
     branches:
-      - master
+      - main
     paths-ignore:
       - "**/README.md"
 jobs:
@@ -219,6 +219,36 @@ jobs:
                   }
               }' "$file" > tmp.list && mv tmp.list "${file}"
           done
+
+      - name: Convert IDN domains to punycode
+        run: |
+          python3 - <<'PY'
+          import glob
+
+          def encode_domain(value):
+              if value.isascii():
+                  return value
+              try:
+                  return value.encode("idna").decode("ascii")
+              except UnicodeError:
+                  return value
+
+          for path in sorted(glob.glob("download/**/*.list", recursive=True)):
+              with open(path, encoding="utf-8") as file:
+                  lines = file.read().splitlines()
+              result = []
+              changed = False
+              for line in lines:
+                  parts = line.split(",")
+                  if len(parts) >= 2 and parts[0] in ("DOMAIN", "DOMAIN-SUFFIX") and not parts[1].isascii():
+                      parts[1] = encode_domain(parts[1])
+                      line = ",".join(parts)
+                      changed = True
+                  result.append(line)
+              if changed:
+                  with open(path, "w", encoding="utf-8", newline="\n") as file:
+                      file.write("\n".join(result) + "\n")
+          PY
 
       - name: Copy single files
         run: |
@@ -474,63 +504,112 @@ jobs:
                   printf "{\n";
                   printf "  \"version\": 1,\n";
                   printf "  \"rules\": [\n";
-                  printf "    {\n";
+              }
+              function strip_quotes(value) {
+                  sub(/^"/, "", value);
+                  sub(/^'"'"'/, "", value);
+                  sub(/"$/, "", value);
+                  sub(/'"'"'$/, "", value);
+                  return value;
+              }
+              function wildcard_regex(value,    i, c, out) {
+                  out = "";
+                  for (i = 1; i <= length(value); i++) {
+                      c = substr(value, i, 1);
+                      if (c == "*") {
+                          out = out ".*";
+                      } else if (c == "?") {
+                          out = out ".";
+                      } else if (index("\\^$.[](){}|+", c) > 0) {
+                          out = out "\\" c;
+                      } else {
+                          out = out c;
+                      }
+                  }
+                  return "^" out "$";
+              }
+              function json_escape(value,    i, c, out) {
+                  out = "";
+                  for (i = 1; i <= length(value); i++) {
+                      c = substr(value, i, 1);
+                      if (c == "\\" || c == "\"") {
+                          out = out "\\";
+                      }
+                      out = out c;
+                  }
+                  return out;
               }
               {
-                  if($1 == "DOMAIN-REGEX" && match($0, ",")){
-                      $2 = substr($0, RSTART + 1);
-                      gsub(/\\/, "\\\\", $2);
-                  }
-                  sub(/^"/, "", $2);
-                  sub(/^'"'"'/, "", $2);
-                  sub(/"$/, "", $2);
-                  sub(/'"'"'$/, "", $2);
-                  $2 = "\"" $2 "\"";
+                  is_wildcard = 0;
                   if ($1 == "DOMAIN") {
-                      if (!domain++) {
-                          if (NR > 1) printf "\n      ],\n";
-                          printf "      \"domain\": [\n";
-                          printf "        %s", $2;
-                      } else {
-                          printf ",\n        %s", $2;
-                      }
+                      key = "domain";
+                      value = $2;
                   } else if ($1 == "DOMAIN-SUFFIX") {
-                      if (!suffix++) {
-                          if (NR > 1) printf "\n      ],\n";
-                          printf "      \"domain_suffix\": [\n";
-                          printf "        %s", $2;
-                      } else {
-                          printf ",\n        %s", $2;
-                      }
+                      key = "domain_suffix";
+                      value = $2;
                   } else if ($1 == "DOMAIN-KEYWORD") {
-                      if (!keyword++) {
-                          if (NR > 1) printf "\n      ],\n";
-                          printf "      \"domain_keyword\": [\n";
-                          printf "        %s", $2;
+                      key = "domain_keyword";
+                      value = $2;
+                  } else if ($1 == "DOMAIN-WILDCARD") {
+                      key = "domain_regex";
+                      is_wildcard = 1;
+                      if (match($0, ",")) {
+                          value = substr($0, RSTART + 1);
                       } else {
-                          printf ",\n        %s", $2;
+                          value = $2;
                       }
                   } else if ($1 == "DOMAIN-REGEX") {
-                      if (!regex++) {
-                          if (NR > 1) printf "\n      ],\n";
-                          printf "      \"domain_regex\": [\n";
-                          printf "        %s", $2;
+                      key = "domain_regex";
+                      if (match($0, ",")) {
+                          value = substr($0, RSTART + 1);
                       } else {
-                          printf ",\n        %s", $2;
+                          value = $2;
                       }
                   } else if ($1 == "IP-CIDR" || $1 == "IP-CIDR6") {
-                      if (!cidr++) {
-                          if (NR > 1) printf "\n      ],\n";
-                          printf "      \"ip_cidr\": [\n";
-                          printf "        %s", $2;
+                      key = "ip_cidr";
+                      value = $2;
+                  } else if ($1 == "PROCESS-NAME") {
+                      key = "process_name";
+                      if (match($0, ",")) {
+                          value = substr($0, RSTART + 1);
                       } else {
-                          printf ",\n        %s", $2;
+                          value = $2;
                       }
+                  } else {
+                      next;
                   }
+
+                  value = strip_quotes(value);
+                  if (is_wildcard) {
+                      value = wildcard_regex(value);
+                  }
+                  value = json_escape(value);
+                  value = "\"" value "\"";
+
+                  if (!started) {
+                      printf "    {\n";
+                      started = 1;
+                  }
+                  if (key != current_key) {
+                      if (current_key != "") {
+                          printf "\n      ],\n";
+                      }
+                      printf "      \"%s\": [\n", key;
+                      current_key = key;
+                      first_value = 1;
+                  }
+                  if (!first_value) {
+                      printf ",\n";
+                  }
+                  printf "        %s", value;
+                  first_value = 0;
+                  has_rule = 1;
               }
               END {
-                  printf "\n      ]\n";
-                  printf "    }\n";
+                  if (has_rule) {
+                      printf "\n      ]\n";
+                      printf "    }\n";
+                  }
                   printf "  ]\n";
                   printf "}\n";
               }' "$file" > "singbox/version1/$(basename "$file" ".list").json"
@@ -550,7 +629,7 @@ jobs:
         run: |
           # singbox_version=$(curl -fsSL https://github.com/SagerNet/sing-box/releases | grep -oE '/SagerNet/sing-box/releases/tag/[^\"]*'| sort -rV | head -1 | sed 's/.*v//')
 
-          singbox_version="1.14.0-alpha.10"
+          singbox_version="1.14.9"
 
           wget "https://github.com/SagerNet/sing-box/releases/download/v${singbox_version}/sing-box-${singbox_version}-linux-amd64.tar.gz" -O - | tar -zxf -
 
@@ -737,7 +816,7 @@ jobs:
           cd push || exit 1
           git init
           git config --local user.name "github-actions[bot]"
-          git config --local user.email "81022122+github-actions[bot]@users.noreply.github.com"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b ruleset
           git add .
           git commit -m "Auto Update Ruleset ${update_version}"
