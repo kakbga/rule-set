@@ -732,6 +732,8 @@ jobs:
               }' "$file" > "quantumultx/$(basename "$file")"
           done
           rm -f quantumultx/*-resolve.list
+          cp custom/quantumultx/AiCollection.list quantumultx/AiCollection.list
+          cp custom/quantumultx/hongguo.list quantumultx/hongguo.list
 
       - name: Generate loon ruleset
         run: |
