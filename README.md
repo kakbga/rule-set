@@ -14,6 +14,8 @@
 
 收集于互联网，面向 mihomo/clash.meta、surge、loon、stash、shadowrocket、quantumultx、egern 和 sing-box 多个代理工具的定制 [规则集](https://github.com/kakbga/rule-set/tree/main/ruleset)
 
+大部分规则由 [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) 的 geosite/geoip 规则转换而来，另合并部分其他上游规则以及 [custom/](custom) 目录中的手动维护规则。
+
 - **[规则说明](#规则说明)**
 - **[手动维护规则](#手动维护规则)**
 - **[surge、loon、shadowrocket、quantumultx、egern、mihomo/clash.meta 和 stash 完整规则集目录](#surgeloonshadowrocketquantumultxegernmihomoclashmeta-和-stash-完整规则集目录)**
