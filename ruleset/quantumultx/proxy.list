@@ -4,12 +4,8 @@ HOST,adobeereg.com,proxy
 HOST,agb9r0ad.qllfkl.com,proxy
 HOST,angle.com.tw,proxy
 HOST,api-p.videomarket.jp,proxy
-HOST,appleworldwidedeveloper.hb-api.omtrdc.net,proxy
-HOST,appleworldwidedeveloper.sc.omtrdc.net,proxy
-HOST,asahishimbun.sc.omtrdc.net,proxy
 HOST,aurora-customization-usw2.lithium.com,proxy
 HOST,bbs.boingboing.net,proxy
-HOST,beatselectronicsllc.tt.omtrdc.net,proxy
 HOST,beck-online.beck.de,proxy
 HOST,blizzard.nefficient.co.kr,proxy
 HOST,board.zash.run.place,proxy
@@ -27,12 +23,8 @@ HOST,databank.worldbank.org,proxy
 HOST,datarouter.apps.netherrealm.com,proxy
 HOST,deribit.cdn.prismic.io,proxy
 HOST,deutschewelle.h-cdn.com,proxy
-HOST,disneyplus.com.ssl.sc.omtrdc.net,proxy
 HOST,dl.begellhouse.com,proxy
-HOST,ea.tt.omtrdc.net,proxy
 HOST,elib.maruzen.co.jp,proxy
-HOST,espn.hb.omtrdc.net,proxy
-HOST,espndotcom.tt.omtrdc.net,proxy
 HOST,f3b7q2p3.ssl.hwcdn.net,proxy
 HOST,faronics.kayako.com,proxy
 HOST,firstsearch.oclc.org,proxy
@@ -47,10 +39,8 @@ HOST,http-intake.logs.us5.datadoghq.com,proxy
 HOST,hub.slarker.me,proxy
 HOST,i.jeded.com,proxy
 HOST,imperial.insendi.com,proxy
-HOST,lgelectronics.122.2o7.net,proxy
 HOST,licdn.cn.cdn20.com,proxy
 HOST,link.theplatform.com,proxy
-HOST,linkedin.sc.omtrdc.net,proxy
 HOST,live-patreon-marketing.pantheonsite.io,proxy
 HOST,medone-education.thieme.com,proxy
 HOST,muse.jhu.edu,proxy
@@ -69,13 +59,11 @@ HOST,ntp6.ntp-servers.net,proxy
 HOST,ntp7.ntp-servers.net,proxy
 HOST,ntppool1.time.nl,proxy
 HOST,ntppool2.time.nl,proxy
-HOST,nvidia.tt.omtrdc.net,proxy
 HOST,o1158394.ingest.us.sentry.io,proxy
 HOST,ood.opsource.net,proxy
 HOST,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com,proxy
 HOST,public-us-pingsx.api.clonoth.com,proxy
 HOST,q676790b.pmhcjk.com,proxy
-HOST,qualcomm.sc.omtrdc.net,proxy
 HOST,rink.hockeyapp.net,proxy
 HOST,roovza-launches.appsflyersdk.com,proxy
 HOST,roovza.inapps.appsflyersdk.com,proxy
@@ -95,8 +83,6 @@ HOST,rsshub.rss.tips,proxy
 HOST,rsshub.rssforever.com,proxy
 HOST,rsshub.umzzz.com,proxy
 HOST,rsshub2.asailor.org,proxy
-HOST,standchartbank.sc.omtrdc.net,proxy
-HOST,standchartbank.tt.omtrdc.net,proxy
 HOST,store.ui.com.cn,proxy
 HOST,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,proxy
 HOST,supercell.helpshift.com,proxy
@@ -105,7 +91,6 @@ HOST,time.nrc.ca,proxy
 HOST,time.smg.gov.mo,proxy
 HOST,time.ufe.cz,proxy
 HOST,ubisoft.siteintercept.qualtrics.com,proxy
-HOST,vmware.tt.omtrdc.net,proxy
 HOST,vsmarketplacebadge.apphb.com,proxy
 HOST,widgets.stripst.com,proxy
 HOST,wrds-www.wharton.upenn.edu,proxy
@@ -15784,6 +15769,7 @@ HOST-SUFFIX,mobilepornmovies.com,proxy
 HOST-SUFFIX,mobileview.page,proxy
 HOST-SUFFIX,mobilevrxxx.com,proxy
 HOST-SUFFIX,mobileways.de,proxy
+HOST-SUFFIX,mobilism.org,proxy
 HOST-SUFFIX,mobimon.com.tw,proxy
 HOST-SUFFIX,mobmyanmar.com,proxy
 HOST-SUFFIX,moby.to,proxy
@@ -17669,6 +17655,7 @@ HOST-SUFFIX,opac-project.eu,proxy
 HOST-SUFFIX,open.firstory.me,proxy
 HOST-SUFFIX,openai.com,proxy
 HOST-SUFFIX,openai.org,proxy
+HOST-SUFFIX,openaifoundation.org,proxy
 HOST-SUFFIX,openaimerge.com,proxy
 HOST-SUFFIX,openamt.com,proxy
 HOST-SUFFIX,openapiplatform.com,proxy
@@ -22082,6 +22069,7 @@ HOST-SUFFIX,t2.ru,proxy
 HOST-SUFFIX,t66y.com,proxy
 HOST-SUFFIX,taa-usa.org,proxy
 HOST-SUFFIX,taaze.tw,proxy
+HOST-SUFFIX,tabbit.ai,proxy
 HOST-SUFFIX,tabooporn.tv,proxy
 HOST-SUFFIX,tabooporns.com,proxy
 HOST-SUFFIX,tabootube.xxx,proxy

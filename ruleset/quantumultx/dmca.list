@@ -53,7 +53,6 @@ HOST,tracker.dmcomic.org,dmca
 HOST,tracker.dump.cl,dmca
 HOST,tracker.fansub.id,dmca
 HOST,tracker.fatkhoala.org,dmca
-HOST,tracker.flatuslifir.is,dmca
 HOST,tracker.gcrreen.xyz,dmca
 HOST,tracker.hismz.cn,dmca
 HOST,tracker.iperson.xyz,dmca
@@ -818,6 +817,7 @@ HOST-SUFFIX,tracker.files.fm,dmca
 HOST-SUFFIX,tracker.filetracker.pl,dmca
 HOST-SUFFIX,tracker.fixr.pro,dmca
 HOST-SUFFIX,tracker.flashtorrents.org,dmca
+HOST-SUFFIX,tracker.flatuslifir.is,dmca
 HOST-SUFFIX,tracker.fnix.net,dmca
 HOST-SUFFIX,tracker.foreverpirates.co,dmca
 HOST-SUFFIX,tracker.fortu.io,dmca

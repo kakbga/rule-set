@@ -53,7 +53,6 @@ DOMAIN,tracker.dmcomic.org
 DOMAIN,tracker.dump.cl
 DOMAIN,tracker.fansub.id
 DOMAIN,tracker.fatkhoala.org
-DOMAIN,tracker.flatuslifir.is
 DOMAIN,tracker.gcrreen.xyz
 DOMAIN,tracker.hismz.cn
 DOMAIN,tracker.iperson.xyz
@@ -818,6 +817,7 @@ DOMAIN-SUFFIX,tracker.files.fm
 DOMAIN-SUFFIX,tracker.filetracker.pl
 DOMAIN-SUFFIX,tracker.fixr.pro
 DOMAIN-SUFFIX,tracker.flashtorrents.org
+DOMAIN-SUFFIX,tracker.flatuslifir.is
 DOMAIN-SUFFIX,tracker.fnix.net
 DOMAIN-SUFFIX,tracker.foreverpirates.co
 DOMAIN-SUFFIX,tracker.fortu.io
