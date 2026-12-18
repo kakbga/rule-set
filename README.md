@@ -87,7 +87,7 @@ ruleset/
 对支持 `no-resolve` 参数的代理工具规则，默认会携带 `no-resolve` 参数，而文件名以 '-resolve' 结尾的规则集会去掉 `no-resolve` 参数
 
 > [!NOTE]
-> 下表的“规则源”列出主要上游来源，部分规则还会合并本仓库 [`custom/`](custom) 目录中的手动维护规则，详见 [手动维护规则](#手动维护规则)。
+> 下表的规则源列出主要上游来源，部分规则还会合并本仓库 [custom/](custom) 目录中的手动维护规则，详见 [手动维护规则](#手动维护规则)。
 
 <table>
   <thead>
@@ -531,46 +531,42 @@ ruleset/
 
 ### 手动维护规则
 
-仓库中由人工维护的规则存放在 [`custom/`](custom) 目录。每次自动构建时，这些文件会与上游规则合并、去重后生成到 `ruleset/` 下。**不要直接修改 `ruleset/` 中的文件**，因为 `ruleset/` 是构建产物，下次构建会整体重新生成。
+仓库中由人工维护的规则存放在 [custom/](custom) 目录。每次自动构建时，这些文件会与上游规则合并、去重后生成到 ruleset/ 下。**不要直接修改 ruleset/ 中的文件**，因为 ruleset/ 是构建产物，下次构建会整体重新生成。
 
-`custom/` 下的普通规则使用与 mihomo/Clash 相同的规则格式，不需要写策略名，例如：
+custom/ 下的普通规则使用与 mihomo/Clash 相同的规则格式，不需要写策略名，例如：
 
-```text
-DOMAIN,example.com
-DOMAIN-SUFFIX,example.net
-DOMAIN-KEYWORD,example
-IP-CIDR,203.0.113.0/24,no-resolve
-```
+    DOMAIN,example.com
+    DOMAIN-SUFFIX,example.net
+    DOMAIN-KEYWORD,example
+    IP-CIDR,203.0.113.0/24,no-resolve
 
-仅用于 Quantumult X 的规则放在 `custom/quantumultx/`，使用 Quantumult X 格式，每行需要带策略名：
+仅用于 Quantumult X 的规则放在 custom/quantumultx/，使用 Quantumult X 格式，每行需要带策略名：
 
-```text
-HOST-SUFFIX,example.com,策略名
-```
+    HOST-SUFFIX,example.com,策略名
 
 当前手动维护文件及合并目标：
 
 | 文件 | 合并目标 / 作用 |
 | --- | --- |
-| [`custom/apns.list`](custom/apns.list) | 合并到 `apns` |
-| [`custom/apple.list`](custom/apple.list) | 合并到 `apple` |
-| [`custom/apple-intelligence.list`](custom/apple-intelligence.list) | 合并到 `apple-proxy`、`ai` |
-| [`custom/cdn.list`](custom/cdn.list) | 合并到 `cdn` |
-| [`custom/crypto.list`](custom/crypto.list) | 合并到 `crypto` |
-| [`custom/direct.list`](custom/direct.list) | 合并到 `cn` |
-| [`custom/direct-need-to-remove.list`](custom/direct-need-to-remove.list) | 从 `cn` 中排除 |
-| [`custom/microsoft.list`](custom/microsoft.list) | 合并到 `microsoft` |
-| [`custom/proxy.list`](custom/proxy.list) | 合并到 `proxy` |
-| [`custom/reject-need-to-remove.list`](custom/reject-need-to-remove.list) | 从 `adrules` 中排除 |
-| [`custom/speedtest.list`](custom/speedtest.list) | 合并到 `speedtest` |
-| [`custom/telegram.list`](custom/telegram.list) | 合并到 `socialmedia` |
-| [`custom/domain/fake-ip-filter.list`](custom/domain/fake-ip-filter.list) | 生成 `meta/domain/fake-ip-filter.*` 和 `singbox/version*/fake-ip-filter.*`，不参与 QX、Surge、Loon 等规则集 |
-| [`custom/quantumultx/AiCollection.list`](custom/quantumultx/AiCollection.list) | 直接复制为 `quantumultx/AiCollection.list`，仅用于 Quantumult X |
-| [`custom/quantumultx/hongguo.list`](custom/quantumultx/hongguo.list) | 直接复制为 `quantumultx/hongguo.list`，仅用于 Quantumult X |
+| [custom/apns.list](custom/apns.list) | 合并到 apns |
+| [custom/apple.list](custom/apple.list) | 合并到 apple |
+| [custom/apple-intelligence.list](custom/apple-intelligence.list) | 合并到 apple-proxy、ai |
+| [custom/cdn.list](custom/cdn.list) | 合并到 cdn |
+| [custom/crypto.list](custom/crypto.list) | 合并到 crypto |
+| [custom/direct.list](custom/direct.list) | 合并到 cn |
+| [custom/direct-need-to-remove.list](custom/direct-need-to-remove.list) | 从 cn 中排除 |
+| [custom/microsoft.list](custom/microsoft.list) | 合并到 microsoft |
+| [custom/proxy.list](custom/proxy.list) | 合并到 proxy |
+| [custom/reject-need-to-remove.list](custom/reject-need-to-remove.list) | 从 adrules 中排除 |
+| [custom/speedtest.list](custom/speedtest.list) | 合并到 speedtest |
+| [custom/telegram.list](custom/telegram.list) | 合并到 socialmedia |
+| [custom/domain/fake-ip-filter.list](custom/domain/fake-ip-filter.list) | 生成 meta/domain/fake-ip-filter.* 和 singbox/version*/fake-ip-filter.*，不参与 QX、Surge、Loon 等规则集 |
+| [custom/quantumultx/AiCollection.list](custom/quantumultx/AiCollection.list) | 直接复制为 quantumultx/AiCollection.list，仅用于 Quantumult X |
+| [custom/quantumultx/hongguo.list](custom/quantumultx/hongguo.list) | 直接复制为 quantumultx/hongguo.list，仅用于 Quantumult X |
 
-`*-need-to-remove.list` 是排除清单，按整行精确匹配，不会作为规则新增。手动规则合并后会参与去重和排序；如果某条规则已被更宽泛的 `DOMAIN-SUFFIX` 覆盖，或命中排除清单，可能不会出现在最终结果中。`DOMAIN-REGEX`、`PROCESS-NAME` 不会进入 Quantumult X 输出。
+*-need-to-remove.list 是排除清单，按整行精确匹配，不会作为规则新增。手动规则合并后会参与去重和排序；如果某条规则已被更宽泛的 DOMAIN-SUFFIX 覆盖，或命中排除清单，可能不会出现在最终结果中。DOMAIN-REGEX、PROCESS-NAME 不会进入 Quantumult X 输出。
 
-新增普通规则文件时，需要在 `.github/workflows/run.yml` 对应的合并步骤中将其加入 `cat` 列表；新增仅 QX 使用的文件时，需要在 `Generate quantumultx ruleset` 步骤中追加对应的 `cp` 命令。推送到 `main` 后会自动构建，结果生成到 `ruleset/` 目录。
+新增普通规则文件时，需要在 .github/workflows/run.yml 对应的合并步骤中将其加入 cat 列表；新增仅 QX 使用的文件时，需要在 Generate quantumultx ruleset 步骤中追加对应的 cp 命令。推送到 main 后会自动构建，结果生成到 ruleset/ 目录。
 
 ## 规则目录
 
