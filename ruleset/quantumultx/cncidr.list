@@ -15569,6 +15569,7 @@ IP6-CIDR,2406:4340::/32,cncidr
 IP6-CIDR,2406:4380::/32,cncidr
 IP6-CIDR,2406:43c0::/32,cncidr
 IP6-CIDR,2406:440::/32,cncidr
+IP6-CIDR,2406:4440:f000::/44,cncidr
 IP6-CIDR,2406:4480::/32,cncidr
 IP6-CIDR,2406:4500::/32,cncidr
 IP6-CIDR,2406:4680::/32,cncidr
@@ -18234,9 +18235,7 @@ IP6-CIDR,2a0f:1cc5:661::/48,cncidr
 IP6-CIDR,2a0f:1cc5:6a0::/48,cncidr
 IP6-CIDR,2a0f:1cc5:6c0::/42,cncidr
 IP6-CIDR,2a0f:1cc5:d00::/48,cncidr
-IP6-CIDR,2a0f:1cc5:f00::/47,cncidr
-IP6-CIDR,2a0f:1cc5:f02::/48,cncidr
-IP6-CIDR,2a0f:1cc5:f04::/46,cncidr
+IP6-CIDR,2a0f:1cc5:f00::/45,cncidr
 IP6-CIDR,2a0f:1cc5:f08::/47,cncidr
 IP6-CIDR,2a0f:1cc5:f10::/48,cncidr
 IP6-CIDR,2a0f:1cc5:f12::/47,cncidr
@@ -18274,7 +18273,7 @@ IP6-CIDR,2a0f:6280:7400::/39,cncidr
 IP6-CIDR,2a0f:6284:4c00::/44,cncidr
 IP6-CIDR,2a0f:6284:4c20::/44,cncidr
 IP6-CIDR,2a0f:6284:4c30::/48,cncidr
-IP6-CIDR,2a0f:6284:4c40::/44,cncidr
+IP6-CIDR,2a0f:6284:4c40::/43,cncidr
 IP6-CIDR,2a0f:6284:4c60::/44,cncidr
 IP6-CIDR,2a0f:6284:4c80::/43,cncidr
 IP6-CIDR,2a0f:6284:4ca0::/44,cncidr
@@ -18574,10 +18573,13 @@ IP6-CIDR,2a13:aac4::/32,cncidr
 IP6-CIDR,2a13:b487:1101::/48,cncidr
 IP6-CIDR,2a13:b487:1102::/48,cncidr
 IP6-CIDR,2a13:b487:1106::/47,cncidr
-IP6-CIDR,2a13:b487:1200::/44,cncidr
+IP6-CIDR,2a13:b487:1200::/42,cncidr
 IP6-CIDR,2a13:e5c0:ee02::/48,cncidr
 IP6-CIDR,2a14:4380::/32,cncidr
 IP6-CIDR,2a14:5f04::/30,cncidr
+IP6-CIDR,2a14:6782:1000::/36,cncidr
+IP6-CIDR,2a14:6782:3000::/36,cncidr
+IP6-CIDR,2a14:6782:4000::/36,cncidr
 IP6-CIDR,2a14:6783::/32,cncidr
 IP6-CIDR,2a14:6784::/31,cncidr
 IP6-CIDR,2a14:67c1:a125::/48,cncidr

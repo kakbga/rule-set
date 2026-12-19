@@ -73,6 +73,7 @@ tracker.nucozer-tracker.ml
 tracker.opentorrent.top
 tracker.orsvarn.com
 tracker.picotorrent.one
+tracker.plx.im
 tracker.privateseedbox.xyz
 tracker.segso.net
 tracker.sharebro.in
@@ -87,7 +88,6 @@ tracker.tvgc.win
 tracker.waaa.moe
 tracker.webtorrent.dev
 tracker.xiaoduola.xyz
-tracker.xn--djrq4gl4hvoi.top
 tracker.yemekyedim.com
 tracker.zond.org
 ttk2.nbaonlineservice.com
@@ -307,6 +307,7 @@ yuptracker-eu.gaijinent.com
 +.dxdhd.com
 +.eastgame.org
 +.eddie4.nl
++.edgev.duckdns.org
 +.edu.uifr.ru
 +.ehtracker.org
 +.eliastre100.fr
@@ -859,7 +860,6 @@ yuptracker-eu.gaijinent.com
 +.tracker.leechers-paradise.org
 +.tracker.lelux.fi
 +.tracker.lilithraws.cf
-+.tracker.linvk.com
 +.tracker.loadbt.com
 +.tracker.marshyonline.net
 +.tracker.martlet.tk
@@ -896,7 +896,6 @@ yuptracker-eu.gaijinent.com
 +.tracker.pirateparty.gr
 +.tracker.piratepublic.com
 +.tracker.playground.ru
-+.tracker.plx.im
 +.tracker.pmman.tech
 +.tracker.pomf.se
 +.tracker.port443.xyz
@@ -970,6 +969,7 @@ yuptracker-eu.gaijinent.com
 +.tracker.xdvdz.com
 +.tracker.xfsub.com
 +.tracker.xku.tv
++.tracker.xn--djrq4gl4hvoi.top
 +.tracker.y34r.net
 +.tracker.ygsub.com
 +.tracker.yify-torrents.com
@@ -1017,6 +1017,7 @@ yuptracker-eu.gaijinent.com
 +.u4.trakx.nibba.trade
 +.ubits.club
 +.udp-tracker.shittyurl.org
++.udp.tracker.linvk.com
 +.uhdbits.org
 +.ulfbrueggemann.no-ip.org
 +.ultra.zt.ua

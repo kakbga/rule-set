@@ -73,6 +73,7 @@ HOST,tracker.nucozer-tracker.ml,dmca
 HOST,tracker.opentorrent.top,dmca
 HOST,tracker.orsvarn.com,dmca
 HOST,tracker.picotorrent.one,dmca
+HOST,tracker.plx.im,dmca
 HOST,tracker.privateseedbox.xyz,dmca
 HOST,tracker.segso.net,dmca
 HOST,tracker.sharebro.in,dmca
@@ -87,7 +88,6 @@ HOST,tracker.tvgc.win,dmca
 HOST,tracker.waaa.moe,dmca
 HOST,tracker.webtorrent.dev,dmca
 HOST,tracker.xiaoduola.xyz,dmca
-HOST,tracker.xn--djrq4gl4hvoi.top,dmca
 HOST,tracker.yemekyedim.com,dmca
 HOST,tracker.zond.org,dmca
 HOST,ttk2.nbaonlineservice.com,dmca
@@ -307,6 +307,7 @@ HOST-SUFFIX,drumkitx.com,dmca
 HOST-SUFFIX,dxdhd.com,dmca
 HOST-SUFFIX,eastgame.org,dmca
 HOST-SUFFIX,eddie4.nl,dmca
+HOST-SUFFIX,edgev.duckdns.org,dmca
 HOST-SUFFIX,edu.uifr.ru,dmca
 HOST-SUFFIX,ehtracker.org,dmca
 HOST-SUFFIX,eliastre100.fr,dmca
@@ -859,7 +860,6 @@ HOST-SUFFIX,tracker.leech.ie,dmca
 HOST-SUFFIX,tracker.leechers-paradise.org,dmca
 HOST-SUFFIX,tracker.lelux.fi,dmca
 HOST-SUFFIX,tracker.lilithraws.cf,dmca
-HOST-SUFFIX,tracker.linvk.com,dmca
 HOST-SUFFIX,tracker.loadbt.com,dmca
 HOST-SUFFIX,tracker.marshyonline.net,dmca
 HOST-SUFFIX,tracker.martlet.tk,dmca
@@ -896,7 +896,6 @@ HOST-SUFFIX,tracker.patatje.eu,dmca
 HOST-SUFFIX,tracker.pirateparty.gr,dmca
 HOST-SUFFIX,tracker.piratepublic.com,dmca
 HOST-SUFFIX,tracker.playground.ru,dmca
-HOST-SUFFIX,tracker.plx.im,dmca
 HOST-SUFFIX,tracker.pmman.tech,dmca
 HOST-SUFFIX,tracker.pomf.se,dmca
 HOST-SUFFIX,tracker.port443.xyz,dmca
@@ -970,6 +969,7 @@ HOST-SUFFIX,tracker.x4w.co,dmca
 HOST-SUFFIX,tracker.xdvdz.com,dmca
 HOST-SUFFIX,tracker.xfsub.com,dmca
 HOST-SUFFIX,tracker.xku.tv,dmca
+HOST-SUFFIX,tracker.xn--djrq4gl4hvoi.top,dmca
 HOST-SUFFIX,tracker.y34r.net,dmca
 HOST-SUFFIX,tracker.ygsub.com,dmca
 HOST-SUFFIX,tracker.yify-torrents.com,dmca
@@ -1017,6 +1017,7 @@ HOST-SUFFIX,u2.dmhy.org,dmca
 HOST-SUFFIX,u4.trakx.nibba.trade,dmca
 HOST-SUFFIX,ubits.club,dmca
 HOST-SUFFIX,udp-tracker.shittyurl.org,dmca
+HOST-SUFFIX,udp.tracker.linvk.com,dmca
 HOST-SUFFIX,uhdbits.org,dmca
 HOST-SUFFIX,ulfbrueggemann.no-ip.org,dmca
 HOST-SUFFIX,ultra.zt.ua,dmca
