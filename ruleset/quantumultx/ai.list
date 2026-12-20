@@ -81,6 +81,7 @@ HOST-SUFFIX,arena.ai,ai
 HOST-SUFFIX,artificialanalysis.ai,ai
 HOST-SUFFIX,auth0.com,ai
 HOST-SUFFIX,bard.google.com,ai
+HOST-SUFFIX,bolt.new,ai
 HOST-SUFFIX,byteoversea.com,ai
 HOST-SUFFIX,cerebras.ai,ai
 HOST-SUFFIX,chat.com,ai
@@ -192,6 +193,9 @@ HOST-SUFFIX,livekit.cloud,ai
 HOST-SUFFIX,liveperson.net,ai
 HOST-SUFFIX,llama.com,ai
 HOST-SUFFIX,lmstudio.ai,ai
+HOST-SUFFIX,lovable.app,ai
+HOST-SUFFIX,lovable.dev,ai
+HOST-SUFFIX,lovableproject.com,ai
 HOST-SUFFIX,lovart.ai,ai
 HOST-SUFFIX,lpsnmedia.net,ai
 HOST-SUFFIX,magnific.com,ai
@@ -251,6 +255,8 @@ HOST-SUFFIX,smoot.apple.com,ai
 HOST-SUFFIX,sora.com,ai
 HOST-SUFFIX,spicywriter.com,ai
 HOST-SUFFIX,stitch.withgoogle.com,ai
+HOST-SUFFIX,suno.ai,ai
+HOST-SUFFIX,suno.com,ai
 HOST-SUFFIX,syntx.ai,ai
 HOST-SUFFIX,tabbit.ai,ai
 HOST-SUFFIX,talkai.info,ai
@@ -260,6 +266,8 @@ HOST-SUFFIX,trae.ai,ai
 HOST-SUFFIX,tripo3d.ai,ai
 HOST-SUFFIX,typesafe.ai,ai
 HOST-SUFFIX,undetectable.ai,ai
+HOST-SUFFIX,v0.app,ai
+HOST-SUFFIX,v0.dev,ai
 HOST-SUFFIX,vibes.ai,ai
 HOST-SUFFIX,windsurf.build,ai
 HOST-SUFFIX,windsurf.com,ai

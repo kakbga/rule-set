@@ -55,7 +55,6 @@ DOMAIN,tracker.fansub.id
 DOMAIN,tracker.fatkhoala.org
 DOMAIN,tracker.gcrreen.xyz
 DOMAIN,tracker.hismz.cn
-DOMAIN,tracker.iperson.xyz
 DOMAIN,tracker.ipfsscan.io
 DOMAIN,tracker.ipv6tracker.org
 DOMAIN,tracker.iro.moe
@@ -88,6 +87,7 @@ DOMAIN,tracker.tvgc.win
 DOMAIN,tracker.waaa.moe
 DOMAIN,tracker.webtorrent.dev
 DOMAIN,tracker.xiaoduola.xyz
+DOMAIN,tracker.xn--djrq4gl4hvoi.top
 DOMAIN,tracker.yemekyedim.com
 DOMAIN,tracker.zond.org
 DOMAIN,ttk2.nbaonlineservice.com
@@ -718,7 +718,6 @@ DOMAIN-SUFFIX,tr.abir.ga
 DOMAIN-SUFFIX,tr.back.re
 DOMAIN-SUFFIX,tr.bangumi.moe
 DOMAIN-SUFFIX,tr.btube3.com
-DOMAIN-SUFFIX,tr.burnabyhighstar.com
 DOMAIN-SUFFIX,tr.cili001.com
 DOMAIN-SUFFIX,tr.fuuko.net
 DOMAIN-SUFFIX,tr.greenhat.be
@@ -841,6 +840,7 @@ DOMAIN-SUFFIX,tracker.iamhansen.xyz
 DOMAIN-SUFFIX,tracker.ilibr.org
 DOMAIN-SUFFIX,tracker.imgoingto.icu
 DOMAIN-SUFFIX,tracker.internetwarriors.net
+DOMAIN-SUFFIX,tracker.iperson.xyz
 DOMAIN-SUFFIX,tracker.ipv6tracker.ru
 DOMAIN-SUFFIX,tracker.iriseden.eu
 DOMAIN-SUFFIX,tracker.iriseden.fr
@@ -969,7 +969,6 @@ DOMAIN-SUFFIX,tracker.x4w.co
 DOMAIN-SUFFIX,tracker.xdvdz.com
 DOMAIN-SUFFIX,tracker.xfsub.com
 DOMAIN-SUFFIX,tracker.xku.tv
-DOMAIN-SUFFIX,tracker.xn--djrq4gl4hvoi.top
 DOMAIN-SUFFIX,tracker.y34r.net
 DOMAIN-SUFFIX,tracker.ygsub.com
 DOMAIN-SUFFIX,tracker.yify-torrents.com
@@ -1011,20 +1010,17 @@ DOMAIN-SUFFIX,trontv.com
 DOMAIN-SUFFIX,trun.tom.ru
 DOMAIN-SUFFIX,tube.privacytools.io
 DOMAIN-SUFFIX,tvnihon.com
-DOMAIN-SUFFIX,tycho.sytes.net
 DOMAIN-SUFFIX,u.wwwww.wtf
 DOMAIN-SUFFIX,u2.dmhy.org
 DOMAIN-SUFFIX,u4.trakx.nibba.trade
 DOMAIN-SUFFIX,ubits.club
 DOMAIN-SUFFIX,udp-tracker.shittyurl.org
-DOMAIN-SUFFIX,udp.tracker.linvk.com
 DOMAIN-SUFFIX,uhdbits.org
 DOMAIN-SUFFIX,ulfbrueggemann.no-ip.org
 DOMAIN-SUFFIX,ultra.zt.ua
 DOMAIN-SUFFIX,ultrahd.net
 DOMAIN-SUFFIX,unhide-torrents.org
 DOMAIN-SUFFIX,unlimitz.com
-DOMAIN-SUFFIX,v2.iperson.xyz
 DOMAIN-SUFFIX,valakas.rollo.dnsabr.com
 DOMAIN-SUFFIX,vibe.community
 DOMAIN-SUFFIX,video.blender.org

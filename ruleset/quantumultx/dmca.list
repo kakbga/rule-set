@@ -55,7 +55,6 @@ HOST,tracker.fansub.id,dmca
 HOST,tracker.fatkhoala.org,dmca
 HOST,tracker.gcrreen.xyz,dmca
 HOST,tracker.hismz.cn,dmca
-HOST,tracker.iperson.xyz,dmca
 HOST,tracker.ipfsscan.io,dmca
 HOST,tracker.ipv6tracker.org,dmca
 HOST,tracker.iro.moe,dmca
@@ -88,6 +87,7 @@ HOST,tracker.tvgc.win,dmca
 HOST,tracker.waaa.moe,dmca
 HOST,tracker.webtorrent.dev,dmca
 HOST,tracker.xiaoduola.xyz,dmca
+HOST,tracker.xn--djrq4gl4hvoi.top,dmca
 HOST,tracker.yemekyedim.com,dmca
 HOST,tracker.zond.org,dmca
 HOST,ttk2.nbaonlineservice.com,dmca
@@ -718,7 +718,6 @@ HOST-SUFFIX,tr.abir.ga,dmca
 HOST-SUFFIX,tr.back.re,dmca
 HOST-SUFFIX,tr.bangumi.moe,dmca
 HOST-SUFFIX,tr.btube3.com,dmca
-HOST-SUFFIX,tr.burnabyhighstar.com,dmca
 HOST-SUFFIX,tr.cili001.com,dmca
 HOST-SUFFIX,tr.fuuko.net,dmca
 HOST-SUFFIX,tr.greenhat.be,dmca
@@ -841,6 +840,7 @@ HOST-SUFFIX,tracker.iamhansen.xyz,dmca
 HOST-SUFFIX,tracker.ilibr.org,dmca
 HOST-SUFFIX,tracker.imgoingto.icu,dmca
 HOST-SUFFIX,tracker.internetwarriors.net,dmca
+HOST-SUFFIX,tracker.iperson.xyz,dmca
 HOST-SUFFIX,tracker.ipv6tracker.ru,dmca
 HOST-SUFFIX,tracker.iriseden.eu,dmca
 HOST-SUFFIX,tracker.iriseden.fr,dmca
@@ -969,7 +969,6 @@ HOST-SUFFIX,tracker.x4w.co,dmca
 HOST-SUFFIX,tracker.xdvdz.com,dmca
 HOST-SUFFIX,tracker.xfsub.com,dmca
 HOST-SUFFIX,tracker.xku.tv,dmca
-HOST-SUFFIX,tracker.xn--djrq4gl4hvoi.top,dmca
 HOST-SUFFIX,tracker.y34r.net,dmca
 HOST-SUFFIX,tracker.ygsub.com,dmca
 HOST-SUFFIX,tracker.yify-torrents.com,dmca
@@ -1011,20 +1010,17 @@ HOST-SUFFIX,trontv.com,dmca
 HOST-SUFFIX,trun.tom.ru,dmca
 HOST-SUFFIX,tube.privacytools.io,dmca
 HOST-SUFFIX,tvnihon.com,dmca
-HOST-SUFFIX,tycho.sytes.net,dmca
 HOST-SUFFIX,u.wwwww.wtf,dmca
 HOST-SUFFIX,u2.dmhy.org,dmca
 HOST-SUFFIX,u4.trakx.nibba.trade,dmca
 HOST-SUFFIX,ubits.club,dmca
 HOST-SUFFIX,udp-tracker.shittyurl.org,dmca
-HOST-SUFFIX,udp.tracker.linvk.com,dmca
 HOST-SUFFIX,uhdbits.org,dmca
 HOST-SUFFIX,ulfbrueggemann.no-ip.org,dmca
 HOST-SUFFIX,ultra.zt.ua,dmca
 HOST-SUFFIX,ultrahd.net,dmca
 HOST-SUFFIX,unhide-torrents.org,dmca
 HOST-SUFFIX,unlimitz.com,dmca
-HOST-SUFFIX,v2.iperson.xyz,dmca
 HOST-SUFFIX,valakas.rollo.dnsabr.com,dmca
 HOST-SUFFIX,vibe.community,dmca
 HOST-SUFFIX,video.blender.org,dmca
