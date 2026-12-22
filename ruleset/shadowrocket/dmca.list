@@ -38,6 +38,7 @@ DOMAIN,torrentclub.online
 DOMAIN,torrentclub.space
 DOMAIN,torrents.artixlinux.org
 DOMAIN,torrents.tmtime.dev
+DOMAIN,tr.abir.ga
 DOMAIN,tr.doogh.club
 DOMAIN,tr.qfruiti.in
 DOMAIN,tr.zukizuki.org
@@ -307,6 +308,7 @@ DOMAIN-SUFFIX,drumkitx.com
 DOMAIN-SUFFIX,dxdhd.com
 DOMAIN-SUFFIX,eastgame.org
 DOMAIN-SUFFIX,eddie4.nl
+DOMAIN-SUFFIX,edgev.duckdns.org
 DOMAIN-SUFFIX,edu.uifr.ru
 DOMAIN-SUFFIX,ehtracker.org
 DOMAIN-SUFFIX,eliastre100.fr
@@ -664,7 +666,6 @@ DOMAIN-SUFFIX,t.overflow.biz
 DOMAIN-SUFFIX,t.quic.ws
 DOMAIN-SUFFIX,t1.hloli.org
 DOMAIN-SUFFIX,t1.leech.ie
-DOMAIN-SUFFIX,t1.torrentstream.org
 DOMAIN-SUFFIX,t2.leech.ie
 DOMAIN-SUFFIX,t2.popgo.org
 DOMAIN-SUFFIX,t3.leech.ie
@@ -713,9 +714,9 @@ DOMAIN-SUFFIX,torrenttracker.nwc.acsalaska.net
 DOMAIN-SUFFIX,totheglory.im
 DOMAIN-SUFFIX,tp.m-team.cc.php
 DOMAIN-SUFFIX,tr.abiir.top
-DOMAIN-SUFFIX,tr.abir.ga
 DOMAIN-SUFFIX,tr.back.re
 DOMAIN-SUFFIX,tr.bangumi.moe
+DOMAIN-SUFFIX,tr.burnabyhighstar.com
 DOMAIN-SUFFIX,tr.cili001.com
 DOMAIN-SUFFIX,tr.fuuko.net
 DOMAIN-SUFFIX,tr.greenhat.be

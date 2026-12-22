@@ -38,6 +38,7 @@ HOST,torrentclub.online,dmca
 HOST,torrentclub.space,dmca
 HOST,torrents.artixlinux.org,dmca
 HOST,torrents.tmtime.dev,dmca
+HOST,tr.abir.ga,dmca
 HOST,tr.doogh.club,dmca
 HOST,tr.qfruiti.in,dmca
 HOST,tr.zukizuki.org,dmca
@@ -307,6 +308,7 @@ HOST-SUFFIX,drumkitx.com,dmca
 HOST-SUFFIX,dxdhd.com,dmca
 HOST-SUFFIX,eastgame.org,dmca
 HOST-SUFFIX,eddie4.nl,dmca
+HOST-SUFFIX,edgev.duckdns.org,dmca
 HOST-SUFFIX,edu.uifr.ru,dmca
 HOST-SUFFIX,ehtracker.org,dmca
 HOST-SUFFIX,eliastre100.fr,dmca
@@ -664,7 +666,6 @@ HOST-SUFFIX,t.overflow.biz,dmca
 HOST-SUFFIX,t.quic.ws,dmca
 HOST-SUFFIX,t1.hloli.org,dmca
 HOST-SUFFIX,t1.leech.ie,dmca
-HOST-SUFFIX,t1.torrentstream.org,dmca
 HOST-SUFFIX,t2.leech.ie,dmca
 HOST-SUFFIX,t2.popgo.org,dmca
 HOST-SUFFIX,t3.leech.ie,dmca
@@ -713,9 +714,9 @@ HOST-SUFFIX,torrenttracker.nwc.acsalaska.net,dmca
 HOST-SUFFIX,totheglory.im,dmca
 HOST-SUFFIX,tp.m-team.cc.php,dmca
 HOST-SUFFIX,tr.abiir.top,dmca
-HOST-SUFFIX,tr.abir.ga,dmca
 HOST-SUFFIX,tr.back.re,dmca
 HOST-SUFFIX,tr.bangumi.moe,dmca
+HOST-SUFFIX,tr.burnabyhighstar.com,dmca
 HOST-SUFFIX,tr.cili001.com,dmca
 HOST-SUFFIX,tr.fuuko.net,dmca
 HOST-SUFFIX,tr.greenhat.be,dmca

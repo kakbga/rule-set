@@ -40,6 +40,7 @@ domain_set:
 - torrentclub.space
 - torrents.artixlinux.org
 - torrents.tmtime.dev
+- tr.abir.ga
 - tr.doogh.club
 - tr.qfruiti.in
 - tr.zukizuki.org
@@ -310,6 +311,7 @@ domain_suffix_set:
 - dxdhd.com
 - eastgame.org
 - eddie4.nl
+- edgev.duckdns.org
 - edu.uifr.ru
 - ehtracker.org
 - eliastre100.fr
@@ -667,7 +669,6 @@ domain_suffix_set:
 - t.quic.ws
 - t1.hloli.org
 - t1.leech.ie
-- t1.torrentstream.org
 - t2.leech.ie
 - t2.popgo.org
 - t3.leech.ie
@@ -716,9 +717,9 @@ domain_suffix_set:
 - totheglory.im
 - tp.m-team.cc.php
 - tr.abiir.top
-- tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
+- tr.burnabyhighstar.com
 - tr.cili001.com
 - tr.fuuko.net
 - tr.greenhat.be
