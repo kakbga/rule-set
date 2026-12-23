@@ -1,6 +1,7 @@
 DOMAIN,021912.xyz
 DOMAIN,aboutbeautifulgallopinghorsesinthegreenpasture.online
 DOMAIN,alltorrents.net
+DOMAIN,anime-tracker.aruku.kro.kr
 DOMAIN,banananetwork.qzz.io
 DOMAIN,bittorrent.kali.org
 DOMAIN,bt.beatrice-raws.org
@@ -38,7 +39,6 @@ DOMAIN,torrentclub.online
 DOMAIN,torrentclub.space
 DOMAIN,torrents.artixlinux.org
 DOMAIN,torrents.tmtime.dev
-DOMAIN,tr.abir.ga
 DOMAIN,tr.doogh.club
 DOMAIN,tr.qfruiti.in
 DOMAIN,tr.zukizuki.org
@@ -68,6 +68,7 @@ DOMAIN,tracker.manager.v6.navy
 DOMAIN,tracker.monikadesign.uk
 DOMAIN,tracker.moviesdb.top
 DOMAIN,tracker.moxing.party
+DOMAIN,tracker.nekomi.cn
 DOMAIN,tracker.novaopcj.eu.org
 DOMAIN,tracker.nucozer-tracker.ml
 DOMAIN,tracker.opentorrent.top
@@ -145,7 +146,6 @@ DOMAIN-SUFFIX,alpha.torrenttracker.nl
 DOMAIN-SUFFIX,alpharatio.cc
 DOMAIN-SUFFIX,amigacity.xyz
 DOMAIN-SUFFIX,anidex.moe
-DOMAIN-SUFFIX,anime-tracker.aruku.kro.kr
 DOMAIN-SUFFIX,animebytes.tv
 DOMAIN-SUFFIX,animetorrents.me
 DOMAIN-SUFFIX,anirena.com
@@ -666,6 +666,7 @@ DOMAIN-SUFFIX,t.overflow.biz
 DOMAIN-SUFFIX,t.quic.ws
 DOMAIN-SUFFIX,t1.hloli.org
 DOMAIN-SUFFIX,t1.leech.ie
+DOMAIN-SUFFIX,t1.torrentstream.org
 DOMAIN-SUFFIX,t2.leech.ie
 DOMAIN-SUFFIX,t2.popgo.org
 DOMAIN-SUFFIX,t3.leech.ie
@@ -714,6 +715,7 @@ DOMAIN-SUFFIX,torrenttracker.nwc.acsalaska.net
 DOMAIN-SUFFIX,totheglory.im
 DOMAIN-SUFFIX,tp.m-team.cc.php
 DOMAIN-SUFFIX,tr.abiir.top
+DOMAIN-SUFFIX,tr.abir.ga
 DOMAIN-SUFFIX,tr.back.re
 DOMAIN-SUFFIX,tr.bangumi.moe
 DOMAIN-SUFFIX,tr.burnabyhighstar.com
@@ -868,7 +870,6 @@ DOMAIN-SUFFIX,tracker.moeking.me
 DOMAIN-SUFFIX,tracker.monitorit4.me
 DOMAIN-SUFFIX,tracker.msm8916.com
 DOMAIN-SUFFIX,tracker.nanoha.org
-DOMAIN-SUFFIX,tracker.nekomi.cn
 DOMAIN-SUFFIX,tracker.nextrp.ru
 DOMAIN-SUFFIX,tracker.nitrix.me
 DOMAIN-SUFFIX,tracker.noobsubs.net
