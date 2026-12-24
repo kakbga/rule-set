@@ -1,7 +1,6 @@
 DOMAIN,021912.xyz
 DOMAIN,aboutbeautifulgallopinghorsesinthegreenpasture.online
 DOMAIN,alltorrents.net
-DOMAIN,anime-tracker.aruku.kro.kr
 DOMAIN,banananetwork.qzz.io
 DOMAIN,bittorrent.kali.org
 DOMAIN,bt.beatrice-raws.org
@@ -9,6 +8,10 @@ DOMAIN,bt.svao-ix.ru
 DOMAIN,bvarf.tracker.sh
 DOMAIN,cerf.cs.umd.edu
 DOMAIN,dht.bt251.com
+DOMAIN,dht.ftorrent.com
+DOMAIN,dht.libtorrent.org
+DOMAIN,dht.transmissionbt.com
+DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
 DOMAIN,glotorrents.pw
 DOMAIN,home.yxgz.club
 DOMAIN,irrenhaus.dyndns.dk
@@ -26,6 +29,8 @@ DOMAIN,retracker.lanta.me
 DOMAIN,retracker.local
 DOMAIN,retracker.seven-sky.net
 DOMAIN,retracker.x2k.ru
+DOMAIN,router.bt.ouinet.work
+DOMAIN,router.utorrent.com
 DOMAIN,shahidrazi.online
 DOMAIN,share.hkg-fansub.info
 DOMAIN,t.btcland.xyz
@@ -146,6 +151,7 @@ DOMAIN-SUFFIX,alpha.torrenttracker.nl
 DOMAIN-SUFFIX,alpharatio.cc
 DOMAIN-SUFFIX,amigacity.xyz
 DOMAIN-SUFFIX,anidex.moe
+DOMAIN-SUFFIX,anime-tracker.aruku.kro.kr
 DOMAIN-SUFFIX,animebytes.tv
 DOMAIN-SUFFIX,animetorrents.me
 DOMAIN-SUFFIX,anirena.com
@@ -718,7 +724,6 @@ DOMAIN-SUFFIX,tr.abiir.top
 DOMAIN-SUFFIX,tr.abir.ga
 DOMAIN-SUFFIX,tr.back.re
 DOMAIN-SUFFIX,tr.bangumi.moe
-DOMAIN-SUFFIX,tr.burnabyhighstar.com
 DOMAIN-SUFFIX,tr.cili001.com
 DOMAIN-SUFFIX,tr.fuuko.net
 DOMAIN-SUFFIX,tr.greenhat.be

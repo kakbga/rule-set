@@ -1,7 +1,6 @@
 HOST,021912.xyz,dmca
 HOST,aboutbeautifulgallopinghorsesinthegreenpasture.online,dmca
 HOST,alltorrents.net,dmca
-HOST,anime-tracker.aruku.kro.kr,dmca
 HOST,banananetwork.qzz.io,dmca
 HOST,bittorrent.kali.org,dmca
 HOST,bt.beatrice-raws.org,dmca
@@ -9,6 +8,10 @@ HOST,bt.svao-ix.ru,dmca
 HOST,bvarf.tracker.sh,dmca
 HOST,cerf.cs.umd.edu,dmca
 HOST,dht.bt251.com,dmca
+HOST,dht.ftorrent.com,dmca
+HOST,dht.libtorrent.org,dmca
+HOST,dht.transmissionbt.com,dmca
+HOST,dht.wifi.pps.univ-paris-diderot.fr,dmca
 HOST,glotorrents.pw,dmca
 HOST,home.yxgz.club,dmca
 HOST,irrenhaus.dyndns.dk,dmca
@@ -26,6 +29,8 @@ HOST,retracker.lanta.me,dmca
 HOST,retracker.local,dmca
 HOST,retracker.seven-sky.net,dmca
 HOST,retracker.x2k.ru,dmca
+HOST,router.bt.ouinet.work,dmca
+HOST,router.utorrent.com,dmca
 HOST,shahidrazi.online,dmca
 HOST,share.hkg-fansub.info,dmca
 HOST,t.btcland.xyz,dmca
@@ -146,6 +151,7 @@ HOST-SUFFIX,alpha.torrenttracker.nl,dmca
 HOST-SUFFIX,alpharatio.cc,dmca
 HOST-SUFFIX,amigacity.xyz,dmca
 HOST-SUFFIX,anidex.moe,dmca
+HOST-SUFFIX,anime-tracker.aruku.kro.kr,dmca
 HOST-SUFFIX,animebytes.tv,dmca
 HOST-SUFFIX,animetorrents.me,dmca
 HOST-SUFFIX,anirena.com,dmca
@@ -718,7 +724,6 @@ HOST-SUFFIX,tr.abiir.top,dmca
 HOST-SUFFIX,tr.abir.ga,dmca
 HOST-SUFFIX,tr.back.re,dmca
 HOST-SUFFIX,tr.bangumi.moe,dmca
-HOST-SUFFIX,tr.burnabyhighstar.com,dmca
 HOST-SUFFIX,tr.cili001.com,dmca
 HOST-SUFFIX,tr.fuuko.net,dmca
 HOST-SUFFIX,tr.greenhat.be,dmca

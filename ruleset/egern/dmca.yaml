@@ -3,7 +3,6 @@ domain_set:
 - 021912.xyz
 - aboutbeautifulgallopinghorsesinthegreenpasture.online
 - alltorrents.net
-- anime-tracker.aruku.kro.kr
 - banananetwork.qzz.io
 - bittorrent.kali.org
 - bt.beatrice-raws.org
@@ -11,6 +10,10 @@ domain_set:
 - bvarf.tracker.sh
 - cerf.cs.umd.edu
 - dht.bt251.com
+- dht.ftorrent.com
+- dht.libtorrent.org
+- dht.transmissionbt.com
+- dht.wifi.pps.univ-paris-diderot.fr
 - glotorrents.pw
 - home.yxgz.club
 - irrenhaus.dyndns.dk
@@ -28,6 +31,8 @@ domain_set:
 - retracker.local
 - retracker.seven-sky.net
 - retracker.x2k.ru
+- router.bt.ouinet.work
+- router.utorrent.com
 - shahidrazi.online
 - share.hkg-fansub.info
 - t.btcland.xyz
@@ -149,6 +154,7 @@ domain_suffix_set:
 - alpharatio.cc
 - amigacity.xyz
 - anidex.moe
+- anime-tracker.aruku.kro.kr
 - animebytes.tv
 - animetorrents.me
 - anirena.com
@@ -721,7 +727,6 @@ domain_suffix_set:
 - tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
-- tr.burnabyhighstar.com
 - tr.cili001.com
 - tr.fuuko.net
 - tr.greenhat.be
