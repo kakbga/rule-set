@@ -16,6 +16,7 @@ HOST,statics-marketingsites-eus-ms-com.akamaized.net,microsoft
 HOST,statics-marketingsites-wcus-ms-com.akamaized.net,microsoft
 HOST,vsmarketplacebadge.apphb.com,microsoft
 HOST-SUFFIX,1drv.com,microsoft
+HOST-SUFFIX,1drv.ms,microsoft
 HOST-SUFFIX,21vbc.com,microsoft
 HOST-SUFFIX,21vbluecloud.com,microsoft
 HOST-SUFFIX,21vbluecloud.net,microsoft
@@ -487,9 +488,12 @@ HOST-SUFFIX,office365love.com,microsoft
 HOST-SUFFIX,office365tw.com,microsoft
 HOST-SUFFIX,officeplus.cn,microsoft
 HOST-SUFFIX,officewebapps.cn,microsoft
-HOST-SUFFIX,onedrive,microsoft
+HOST-SUFFIX,onedrive.co,microsoft
+HOST-SUFFIX,onedrive.co.uk,microsoft
 HOST-SUFFIX,onedrive.com,microsoft
-HOST-SUFFIX,onedriveupdater,microsoft
+HOST-SUFFIX,onedrive.eu,microsoft
+HOST-SUFFIX,onedrive.net,microsoft
+HOST-SUFFIX,onedrive.org,microsoft
 HOST-SUFFIX,onenote.com,microsoft
 HOST-SUFFIX,onenote.net,microsoft
 HOST-SUFFIX,onestore.ms,microsoft
@@ -550,7 +554,6 @@ HOST-SUFFIX,sovcloud-static.cn,microsoft
 HOST-SUFFIX,sovcloud-usercontent.cn,microsoft
 HOST-SUFFIX,sovcloud.cn,microsoft
 HOST-SUFFIX,spo-msedge.net,microsoft
-HOST-SUFFIX,spoprod-a.akamaihd.net,microsoft
 HOST-SUFFIX,sprinklesapp.com,microsoft
 HOST-SUFFIX,sqlserveronlinux.com,microsoft
 HOST-SUFFIX,staffhub.ms,microsoft
@@ -637,6 +640,3 @@ HOST-SUFFIX,xboxservices.com,microsoft
 HOST-SUFFIX,xboxstudios.com,microsoft
 HOST-SUFFIX,xbx.lv,microsoft
 HOST-SUFFIX,yammer.com,microsoft
-HOST-KEYWORD,1drv,microsoft
-HOST-KEYWORD,onedrive,microsoft
-HOST-KEYWORD,skydrive,microsoft

@@ -1,10 +1,14 @@
-HOST,ai.google.dev,ai
 HOST,aicode.clients.google.com,ai
 HOST,aicode.clients6.google.com,ai
+HOST,aicode.googleapis.com,ai
+HOST,aida.googleapis.com,ai
+HOST,aisandbox-pa.googleapis.com,ai
 HOST,alkalicore-pa.clients.google.com,ai
 HOST,alkalicore-pa.clients6.google.com,ai
 HOST,alkalimakersuite-pa.clients.google.com,ai
 HOST,alkalimakersuite-pa.clients6.google.com,ai
+HOST,alkalimakersuiteapplets.pa.clients.google.com,ai
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,ai
 HOST,anthropic-com.ghost.io,ai
 HOST,anthropic.com.cdn.cloudflare.net,ai
 HOST,antigravity-pa.googleapis.com,ai
@@ -37,6 +41,7 @@ HOST,gspe1-ssl.ls.apple.com,ai
 HOST,guzzoni.apple.com,ai
 HOST,http-intake.logs.us5.datadoghq.com,ai
 HOST,imagine.meta.com,ai
+HOST,labstailwind.pa.googleapis.com,ai
 HOST,notebooklm-pa.googleapis.com,ai
 HOST,notebooklm.googleapis.com,ai
 HOST,o1158394.ingest.us.sentry.io,ai
@@ -53,6 +58,7 @@ HOST,ppl-ai-file-upload.s3.amazonaws.com,ai
 HOST,pplx-res.cloudinary.com,ai
 HOST,production-copilot-host-westus.webpubsub.azure.com,ai
 HOST,production-openaicom-storage.azureedge.net,ai
+HOST,robinfrontend-pa.googleapis.com,ai
 HOST,servd-anthropic-website.b-cdn.net,ai
 HOST,sydney.bing.com,ai
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,ai
@@ -61,12 +67,11 @@ HOST,www.bing.com,ai
 HOST-SUFFIX,agentclientprotocol.com,ai
 HOST-SUFFIX,ai.azure.com,ai
 HOST-SUFFIX,ai.com,ai
+HOST-SUFFIX,ai.dev,ai
+HOST-SUFFIX,ai.google.dev,ai
 HOST-SUFFIX,ai.meta.com,ai
 HOST-SUFFIX,ai.studio,ai
-HOST-SUFFIX,aicode.googleapis.com,ai
-HOST-SUFFIX,aida.googleapis.com,ai
 HOST-SUFFIX,aidemos.meta.com,ai
-HOST-SUFFIX,aisandbox-pa.googleapis.com,ai
 HOST-SUFFIX,aistudio.google.com,ai
 HOST-SUFFIX,ant.dev,ai
 HOST-SUFFIX,anthropic.com,ai
@@ -188,7 +193,6 @@ HOST-SUFFIX,kiro.dev,ai
 HOST-SUFFIX,kling.ai,ai
 HOST-SUFFIX,labs.google,ai
 HOST-SUFFIX,labs.google.com,ai
-HOST-SUFFIX,labstailwind.pa.googleapis.com,ai
 HOST-SUFFIX,langchain.com,ai
 HOST-SUFFIX,livekit.cloud,ai
 HOST-SUFFIX,liveperson.net,ai
@@ -249,7 +253,6 @@ HOST-SUFFIX,qoder.com,ai
 HOST-SUFFIX,qwen.ai,ai
 HOST-SUFFIX,qwen.com,ai
 HOST-SUFFIX,qwenlm.ai,ai
-HOST-SUFFIX,robinfrontend-pa.googleapis.com,ai
 HOST-SUFFIX,searchgpt.com,ai
 HOST-SUFFIX,sider.ai,ai
 HOST-SUFFIX,smoot.apple.com,ai

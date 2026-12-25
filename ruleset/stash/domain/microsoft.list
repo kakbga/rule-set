@@ -16,6 +16,7 @@ statics-marketingsites-eus-ms-com.akamaized.net
 statics-marketingsites-wcus-ms-com.akamaized.net
 vsmarketplacebadge.apphb.com
 +.1drv.com
++.1drv.ms
 +.21vbc.com
 +.21vbluecloud.com
 +.21vbluecloud.net
@@ -487,9 +488,12 @@ vsmarketplacebadge.apphb.com
 +.office365tw.com
 +.officeplus.cn
 +.officewebapps.cn
-+.onedrive
++.onedrive.co
++.onedrive.co.uk
 +.onedrive.com
-+.onedriveupdater
++.onedrive.eu
++.onedrive.net
++.onedrive.org
 +.onenote.com
 +.onenote.net
 +.onestore.ms
@@ -550,7 +554,6 @@ vsmarketplacebadge.apphb.com
 +.sovcloud-usercontent.cn
 +.sovcloud.cn
 +.spo-msedge.net
-+.spoprod-a.akamaihd.net
 +.sprinklesapp.com
 +.sqlserveronlinux.com
 +.staffhub.ms
