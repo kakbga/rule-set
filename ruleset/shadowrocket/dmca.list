@@ -32,7 +32,6 @@ DOMAIN,torrent.mp3quran.net
 DOMAIN,torrent.opiums.eu
 DOMAIN,torrentclub.space
 DOMAIN,torrents.artixlinux.org
-DOMAIN,tr.abir.ga
 DOMAIN,tr.doogh.club
 DOMAIN,tr.qfruiti.in
 DOMAIN,tracker.alt.cx
@@ -688,6 +687,7 @@ DOMAIN-SUFFIX,torrenttracker.nwc.acsalaska.net
 DOMAIN-SUFFIX,totheglory.im
 DOMAIN-SUFFIX,tp.m-team.cc.php
 DOMAIN-SUFFIX,tr.abiir.top
+DOMAIN-SUFFIX,tr.abir.ga
 DOMAIN-SUFFIX,tr.back.re
 DOMAIN-SUFFIX,tr.bangumi.moe
 DOMAIN-SUFFIX,tr.cili001.com
@@ -789,7 +789,6 @@ DOMAIN-SUFFIX,tracker.files.fm
 DOMAIN-SUFFIX,tracker.filetracker.pl
 DOMAIN-SUFFIX,tracker.fixr.pro
 DOMAIN-SUFFIX,tracker.flashtorrents.org
-DOMAIN-SUFFIX,tracker.flatuslifir.is
 DOMAIN-SUFFIX,tracker.fnix.net
 DOMAIN-SUFFIX,tracker.foreverpirates.co
 DOMAIN-SUFFIX,tracker.fortu.io
@@ -820,6 +819,7 @@ DOMAIN-SUFFIX,tracker.ixuexi.click
 DOMAIN-SUFFIX,tracker.jdx3.org
 DOMAIN-SUFFIX,tracker.jordan.im
 DOMAIN-SUFFIX,tracker.justseed.it
+DOMAIN-SUFFIX,tracker.kagami.blog
 DOMAIN-SUFFIX,tracker.kali.org
 DOMAIN-SUFFIX,tracker.kamigami.org
 DOMAIN-SUFFIX,tracker.kicks-ass.net

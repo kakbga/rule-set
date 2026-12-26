@@ -34,7 +34,6 @@ domain_set:
 - torrent.opiums.eu
 - torrentclub.space
 - torrents.artixlinux.org
-- tr.abir.ga
 - tr.doogh.club
 - tr.qfruiti.in
 - tracker.alt.cx
@@ -691,6 +690,7 @@ domain_suffix_set:
 - totheglory.im
 - tp.m-team.cc.php
 - tr.abiir.top
+- tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
 - tr.cili001.com
@@ -792,7 +792,6 @@ domain_suffix_set:
 - tracker.filetracker.pl
 - tracker.fixr.pro
 - tracker.flashtorrents.org
-- tracker.flatuslifir.is
 - tracker.fnix.net
 - tracker.foreverpirates.co
 - tracker.fortu.io
@@ -823,6 +822,7 @@ domain_suffix_set:
 - tracker.jdx3.org
 - tracker.jordan.im
 - tracker.justseed.it
+- tracker.kagami.blog
 - tracker.kali.org
 - tracker.kamigami.org
 - tracker.kicks-ass.net
