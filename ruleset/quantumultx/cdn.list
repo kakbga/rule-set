@@ -214,6 +214,7 @@ HOST,assets.cloudpilot.ai,cdn
 HOST,assets.cmcmarkets.com,cdn
 HOST,assets.codeguru.com,cdn
 HOST,assets.codepen.io,cdn
+HOST,assets.coderabbit.ai,cdn
 HOST,assets.coinbase.com,cdn
 HOST,assets.coingecko.com,cdn
 HOST,assets.context.ly,cdn
@@ -2784,6 +2785,7 @@ HOST,media.infosec.exchange,cdn
 HOST,media.inhumanity.com,cdn
 HOST,media.invisioncic.com,cdn
 HOST,media.istockphoto.com,cdn
+HOST,media.jewelfeed.com,cdn
 HOST,media.karousell.com,cdn
 HOST,media.kit.com,cdn
 HOST,media.lantern.io,cdn
@@ -3247,7 +3249,6 @@ HOST,mirrors-ubuntu.behostings.com,cdn
 HOST,mirrors.accretive-networks.net,cdn
 HOST,mirrors.advancedhosters.com,cdn
 HOST,mirrors.ae-online.de,cdn
-HOST,mirrors.aliyun.com,cdn
 HOST,mirrors.arpnetworks.com,cdn
 HOST,mirrors.asnet.am,cdn
 HOST,mirrors.atlas.net.co,cdn
@@ -5332,6 +5333,7 @@ HOST-SUFFIX,edgestorewebcdn.azureedge.net,cdn
 HOST-SUFFIX,edgesuite.net,cdn
 HOST-SUFFIX,eggjs.org,cdn
 HOST-SUFFIX,ehgt.org,cdn
+HOST-SUFFIX,elfsightcdn.com,cdn
 HOST-SUFFIX,els-cdn.com,cdn
 HOST-SUFFIX,embedgram.com,cdn
 HOST-SUFFIX,emotivecdn.io,cdn
