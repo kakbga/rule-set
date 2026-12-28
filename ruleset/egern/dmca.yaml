@@ -32,15 +32,16 @@ domain_set:
 - torrent.hificode.in
 - torrent.mp3quran.net
 - torrent.opiums.eu
+- torrent.tracker.durukanbal.com
 - torrentclub.space
 - torrents.artixlinux.org
-- tr.abir.ga
 - tr.doogh.club
 - tr.qfruiti.in
 - tracker.alt.cx
 - tracker.anibt.net
 - tracker.auctor.tv
 - tracker.chaoz.li
+- tracker.dhitechnical.com
 - tracker.dix.tf
 - tracker.dmcomic.org
 - tracker.dump.cl
@@ -675,7 +676,6 @@ domain_suffix_set:
 - torrent.resonatingmedia.com
 - torrent.rus.ec
 - torrent.tdjs.tech
-- torrent.tracker.durukanbal.com
 - torrent.ubuntu.com
 - torrentclub.tech
 - torrentday.com
@@ -691,6 +691,7 @@ domain_suffix_set:
 - totheglory.im
 - tp.m-team.cc.php
 - tr.abiir.top
+- tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
 - tr.btube3.com
@@ -766,7 +767,6 @@ domain_suffix_set:
 - tracker.cypherpunks.ru
 - tracker.desu.sh
 - tracker.devil-torrents.pl
-- tracker.dhitechnical.com
 - tracker.doko.moe
 - tracker.ds.is
 - tracker.ducks.party
@@ -996,6 +996,7 @@ domain_suffix_set:
 - ultrahd.net
 - unhide-torrents.org
 - unlimitz.com
+- v2.iperson.xyz
 - valakas.rollo.dnsabr.com
 - vibe.community
 - video.blender.org

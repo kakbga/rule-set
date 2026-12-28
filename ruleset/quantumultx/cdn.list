@@ -853,6 +853,7 @@ HOST,cdn.javmiku.com,cdn
 HOST,cdn.jetboost.io,cdn
 HOST,cdn.jetphotos.com,cdn
 HOST,cdn.jitbit.com,cdn
+HOST,cdn.jjdsn.site,cdn
 HOST,cdn.joincommunity.xyz,cdn
 HOST,cdn.joinhoney.com,cdn
 HOST,cdn.jolipage.co,cdn
@@ -2439,6 +2440,7 @@ HOST,img.fortawesome.com,cdn
 HOST,img.freepik.com,cdn
 HOST,img.fzf404.art,cdn
 HOST,img.gs,cdn
+HOST,img.gurenla.com,cdn
 HOST,img.hellofresh.com,cdn
 HOST,img.helpnetsecurity.com,cdn
 HOST,img.hentaihaven.xxx,cdn
@@ -4792,6 +4794,7 @@ HOST,www.gutscheinrausch.de,cdn
 HOST,www.pngmart.com,cdn
 HOST,www.tbstat.com,cdn
 HOST,www.typescriptlang.org,cdn
+HOST,wwwfile.realtek.com,cdn
 HOST,wwwimages2.adobe.com,cdn
 HOST,xenia.sote.hu,cdn
 HOST,ximage.c-spanvideo.org,cdn
@@ -4990,6 +4993,7 @@ HOST-SUFFIX,bestjavcdn.com,cdn
 HOST-SUFFIX,betterstackcdn.com,cdn
 HOST-SUFFIX,bftuvip.com,cdn
 HOST-SUFFIX,bfzypic.com,cdn
+HOST-SUFFIX,bgbstatic.com,cdn
 HOST-SUFFIX,bgstatic.com,cdn
 HOST-SUFFIX,biccam.com,cdn
 HOST-SUFFIX,bigcdn.cc,cdn

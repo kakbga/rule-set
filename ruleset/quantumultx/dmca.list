@@ -30,15 +30,16 @@ HOST,torrent.arjlover.net,dmca
 HOST,torrent.hificode.in,dmca
 HOST,torrent.mp3quran.net,dmca
 HOST,torrent.opiums.eu,dmca
+HOST,torrent.tracker.durukanbal.com,dmca
 HOST,torrentclub.space,dmca
 HOST,torrents.artixlinux.org,dmca
-HOST,tr.abir.ga,dmca
 HOST,tr.doogh.club,dmca
 HOST,tr.qfruiti.in,dmca
 HOST,tracker.alt.cx,dmca
 HOST,tracker.anibt.net,dmca
 HOST,tracker.auctor.tv,dmca
 HOST,tracker.chaoz.li,dmca
+HOST,tracker.dhitechnical.com,dmca
 HOST,tracker.dix.tf,dmca
 HOST,tracker.dmcomic.org,dmca
 HOST,tracker.dump.cl,dmca
@@ -672,7 +673,6 @@ HOST-SUFFIX,torrent.nwps.ws,dmca
 HOST-SUFFIX,torrent.resonatingmedia.com,dmca
 HOST-SUFFIX,torrent.rus.ec,dmca
 HOST-SUFFIX,torrent.tdjs.tech,dmca
-HOST-SUFFIX,torrent.tracker.durukanbal.com,dmca
 HOST-SUFFIX,torrent.ubuntu.com,dmca
 HOST-SUFFIX,torrentclub.tech,dmca
 HOST-SUFFIX,torrentday.com,dmca
@@ -688,6 +688,7 @@ HOST-SUFFIX,torrenttracker.nwc.acsalaska.net,dmca
 HOST-SUFFIX,totheglory.im,dmca
 HOST-SUFFIX,tp.m-team.cc.php,dmca
 HOST-SUFFIX,tr.abiir.top,dmca
+HOST-SUFFIX,tr.abir.ga,dmca
 HOST-SUFFIX,tr.back.re,dmca
 HOST-SUFFIX,tr.bangumi.moe,dmca
 HOST-SUFFIX,tr.btube3.com,dmca
@@ -763,7 +764,6 @@ HOST-SUFFIX,tracker.cyberia.is,dmca
 HOST-SUFFIX,tracker.cypherpunks.ru,dmca
 HOST-SUFFIX,tracker.desu.sh,dmca
 HOST-SUFFIX,tracker.devil-torrents.pl,dmca
-HOST-SUFFIX,tracker.dhitechnical.com,dmca
 HOST-SUFFIX,tracker.doko.moe,dmca
 HOST-SUFFIX,tracker.ds.is,dmca
 HOST-SUFFIX,tracker.ducks.party,dmca
@@ -993,6 +993,7 @@ HOST-SUFFIX,ultra.zt.ua,dmca
 HOST-SUFFIX,ultrahd.net,dmca
 HOST-SUFFIX,unhide-torrents.org,dmca
 HOST-SUFFIX,unlimitz.com,dmca
+HOST-SUFFIX,v2.iperson.xyz,dmca
 HOST-SUFFIX,valakas.rollo.dnsabr.com,dmca
 HOST-SUFFIX,vibe.community,dmca
 HOST-SUFFIX,video.blender.org,dmca

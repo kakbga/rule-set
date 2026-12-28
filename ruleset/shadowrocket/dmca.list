@@ -30,15 +30,16 @@ DOMAIN,torrent.arjlover.net
 DOMAIN,torrent.hificode.in
 DOMAIN,torrent.mp3quran.net
 DOMAIN,torrent.opiums.eu
+DOMAIN,torrent.tracker.durukanbal.com
 DOMAIN,torrentclub.space
 DOMAIN,torrents.artixlinux.org
-DOMAIN,tr.abir.ga
 DOMAIN,tr.doogh.club
 DOMAIN,tr.qfruiti.in
 DOMAIN,tracker.alt.cx
 DOMAIN,tracker.anibt.net
 DOMAIN,tracker.auctor.tv
 DOMAIN,tracker.chaoz.li
+DOMAIN,tracker.dhitechnical.com
 DOMAIN,tracker.dix.tf
 DOMAIN,tracker.dmcomic.org
 DOMAIN,tracker.dump.cl
@@ -672,7 +673,6 @@ DOMAIN-SUFFIX,torrent.nwps.ws
 DOMAIN-SUFFIX,torrent.resonatingmedia.com
 DOMAIN-SUFFIX,torrent.rus.ec
 DOMAIN-SUFFIX,torrent.tdjs.tech
-DOMAIN-SUFFIX,torrent.tracker.durukanbal.com
 DOMAIN-SUFFIX,torrent.ubuntu.com
 DOMAIN-SUFFIX,torrentclub.tech
 DOMAIN-SUFFIX,torrentday.com
@@ -688,6 +688,7 @@ DOMAIN-SUFFIX,torrenttracker.nwc.acsalaska.net
 DOMAIN-SUFFIX,totheglory.im
 DOMAIN-SUFFIX,tp.m-team.cc.php
 DOMAIN-SUFFIX,tr.abiir.top
+DOMAIN-SUFFIX,tr.abir.ga
 DOMAIN-SUFFIX,tr.back.re
 DOMAIN-SUFFIX,tr.bangumi.moe
 DOMAIN-SUFFIX,tr.btube3.com
@@ -763,7 +764,6 @@ DOMAIN-SUFFIX,tracker.cyberia.is
 DOMAIN-SUFFIX,tracker.cypherpunks.ru
 DOMAIN-SUFFIX,tracker.desu.sh
 DOMAIN-SUFFIX,tracker.devil-torrents.pl
-DOMAIN-SUFFIX,tracker.dhitechnical.com
 DOMAIN-SUFFIX,tracker.doko.moe
 DOMAIN-SUFFIX,tracker.ds.is
 DOMAIN-SUFFIX,tracker.ducks.party
@@ -993,6 +993,7 @@ DOMAIN-SUFFIX,ultra.zt.ua
 DOMAIN-SUFFIX,ultrahd.net
 DOMAIN-SUFFIX,unhide-torrents.org
 DOMAIN-SUFFIX,unlimitz.com
+DOMAIN-SUFFIX,v2.iperson.xyz
 DOMAIN-SUFFIX,valakas.rollo.dnsabr.com
 DOMAIN-SUFFIX,vibe.community
 DOMAIN-SUFFIX,video.blender.org
