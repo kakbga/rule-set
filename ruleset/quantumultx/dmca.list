@@ -33,6 +33,7 @@ HOST,torrent.opiums.eu,dmca
 HOST,torrent.tracker.durukanbal.com,dmca
 HOST,torrentclub.space,dmca
 HOST,torrents.artixlinux.org,dmca
+HOST,tr.abir.ga,dmca
 HOST,tr.doogh.club,dmca
 HOST,tr.qfruiti.in,dmca
 HOST,tracker.alt.cx,dmca
@@ -688,7 +689,6 @@ HOST-SUFFIX,torrenttracker.nwc.acsalaska.net,dmca
 HOST-SUFFIX,totheglory.im,dmca
 HOST-SUFFIX,tp.m-team.cc.php,dmca
 HOST-SUFFIX,tr.abiir.top,dmca
-HOST-SUFFIX,tr.abir.ga,dmca
 HOST-SUFFIX,tr.back.re,dmca
 HOST-SUFFIX,tr.bangumi.moe,dmca
 HOST-SUFFIX,tr.btube3.com,dmca
@@ -993,7 +993,6 @@ HOST-SUFFIX,ultra.zt.ua,dmca
 HOST-SUFFIX,ultrahd.net,dmca
 HOST-SUFFIX,unhide-torrents.org,dmca
 HOST-SUFFIX,unlimitz.com,dmca
-HOST-SUFFIX,v2.iperson.xyz,dmca
 HOST-SUFFIX,valakas.rollo.dnsabr.com,dmca
 HOST-SUFFIX,vibe.community,dmca
 HOST-SUFFIX,video.blender.org,dmca

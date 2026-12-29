@@ -708,11 +708,16 @@ HOST-SUFFIX,youtube.co.hu,google
 HOST-SUFFIX,youtube.co.id,google
 HOST-SUFFIX,youtube.co.il,google
 HOST-SUFFIX,youtube.co.in,google
+HOST-SUFFIX,youtube.co.it,google
 HOST-SUFFIX,youtube.co.jp,google
 HOST-SUFFIX,youtube.co.ke,google
 HOST-SUFFIX,youtube.co.kr,google
 HOST-SUFFIX,youtube.co.ma,google
+HOST-SUFFIX,youtube.co.me,google
+HOST-SUFFIX,youtube.co.ni,google
+HOST-SUFFIX,youtube.co.nl,google
 HOST-SUFFIX,youtube.co.nz,google
+HOST-SUFFIX,youtube.co.rs,google
 HOST-SUFFIX,youtube.co.th,google
 HOST-SUFFIX,youtube.co.tz,google
 HOST-SUFFIX,youtube.co.ug,google
@@ -730,6 +735,7 @@ HOST-SUFFIX,youtube.com.bo,google
 HOST-SUFFIX,youtube.com.br,google
 HOST-SUFFIX,youtube.com.by,google
 HOST-SUFFIX,youtube.com.co,google
+HOST-SUFFIX,youtube.com.cy,google
 HOST-SUFFIX,youtube.com.do,google
 HOST-SUFFIX,youtube.com.ec,google
 HOST-SUFFIX,youtube.com.ee,google
@@ -743,6 +749,7 @@ HOST-SUFFIX,youtube.com.hn,google
 HOST-SUFFIX,youtube.com.hr,google
 HOST-SUFFIX,youtube.com.jm,google
 HOST-SUFFIX,youtube.com.jo,google
+HOST-SUFFIX,youtube.com.kh,google
 HOST-SUFFIX,youtube.com.kw,google
 HOST-SUFFIX,youtube.com.lb,google
 HOST-SUFFIX,youtube.com.lv,google
@@ -775,6 +782,7 @@ HOST-SUFFIX,youtube.cr,google
 HOST-SUFFIX,youtube.cz,google
 HOST-SUFFIX,youtube.de,google
 HOST-SUFFIX,youtube.dk,google
+HOST-SUFFIX,youtube.ec,google
 HOST-SUFFIX,youtube.ee,google
 HOST-SUFFIX,youtube.es,google
 HOST-SUFFIX,youtube.fi,google
@@ -783,8 +791,10 @@ HOST-SUFFIX,youtube.ge,google
 HOST-SUFFIX,youtube.gr,google
 HOST-SUFFIX,youtube.gt,google
 HOST-SUFFIX,youtube.hk,google
+HOST-SUFFIX,youtube.hn,google
 HOST-SUFFIX,youtube.hr,google
 HOST-SUFFIX,youtube.hu,google
+HOST-SUFFIX,youtube.id,google
 HOST-SUFFIX,youtube.ie,google
 HOST-SUFFIX,youtube.in,google
 HOST-SUFFIX,youtube.iq,google
@@ -795,6 +805,7 @@ HOST-SUFFIX,youtube.jp,google
 HOST-SUFFIX,youtube.kr,google
 HOST-SUFFIX,youtube.kz,google
 HOST-SUFFIX,youtube.la,google
+HOST-SUFFIX,youtube.li,google
 HOST-SUFFIX,youtube.lk,google
 HOST-SUFFIX,youtube.lt,google
 HOST-SUFFIX,youtube.lu,google
@@ -836,6 +847,7 @@ HOST-SUFFIX,youtube.ua,google
 HOST-SUFFIX,youtube.ug,google
 HOST-SUFFIX,youtube.uy,google
 HOST-SUFFIX,youtube.vn,google
+HOST-SUFFIX,youtubebrandcast.com,google
 HOST-SUFFIX,youtubeeducation.com,google
 HOST-SUFFIX,youtubefanfest.com,google
 HOST-SUFFIX,youtubegaming.com,google
@@ -847,6 +859,8 @@ HOST-SUFFIX,youtubego.id,google
 HOST-SUFFIX,youtubego.in,google
 HOST-SUFFIX,youtubekids.com,google
 HOST-SUFFIX,youtubemobilesupport.com,google
+HOST-SUFFIX,youtubemusic.com,google
+HOST-SUFFIX,youtubetv.com,google
 HOST-SUFFIX,yt.be,google
 HOST-SUFFIX,ytimg.com,google
 HOST-SUFFIX,zukunftswerkstatt.de,google

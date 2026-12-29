@@ -33,6 +33,7 @@ DOMAIN,torrent.opiums.eu
 DOMAIN,torrent.tracker.durukanbal.com
 DOMAIN,torrentclub.space
 DOMAIN,torrents.artixlinux.org
+DOMAIN,tr.abir.ga
 DOMAIN,tr.doogh.club
 DOMAIN,tr.qfruiti.in
 DOMAIN,tracker.alt.cx
@@ -688,7 +689,6 @@ DOMAIN-SUFFIX,torrenttracker.nwc.acsalaska.net
 DOMAIN-SUFFIX,totheglory.im
 DOMAIN-SUFFIX,tp.m-team.cc.php
 DOMAIN-SUFFIX,tr.abiir.top
-DOMAIN-SUFFIX,tr.abir.ga
 DOMAIN-SUFFIX,tr.back.re
 DOMAIN-SUFFIX,tr.bangumi.moe
 DOMAIN-SUFFIX,tr.btube3.com
@@ -993,7 +993,6 @@ DOMAIN-SUFFIX,ultra.zt.ua
 DOMAIN-SUFFIX,ultrahd.net
 DOMAIN-SUFFIX,unhide-torrents.org
 DOMAIN-SUFFIX,unlimitz.com
-DOMAIN-SUFFIX,v2.iperson.xyz
 DOMAIN-SUFFIX,valakas.rollo.dnsabr.com
 DOMAIN-SUFFIX,vibe.community
 DOMAIN-SUFFIX,video.blender.org

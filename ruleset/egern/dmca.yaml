@@ -35,6 +35,7 @@ domain_set:
 - torrent.tracker.durukanbal.com
 - torrentclub.space
 - torrents.artixlinux.org
+- tr.abir.ga
 - tr.doogh.club
 - tr.qfruiti.in
 - tracker.alt.cx
@@ -691,7 +692,6 @@ domain_suffix_set:
 - totheglory.im
 - tp.m-team.cc.php
 - tr.abiir.top
-- tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
 - tr.btube3.com
@@ -996,7 +996,6 @@ domain_suffix_set:
 - ultrahd.net
 - unhide-torrents.org
 - unlimitz.com
-- v2.iperson.xyz
 - valakas.rollo.dnsabr.com
 - vibe.community
 - video.blender.org
