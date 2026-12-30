@@ -104,6 +104,7 @@ HOST-SUFFIX,azurecosmosdb.info,microsoft
 HOST-SUFFIX,azurecosmosdb.net,microsoft
 HOST-SUFFIX,azurecr-test.cn,microsoft
 HOST-SUFFIX,azurecr.cn,microsoft
+HOST-SUFFIX,azurecr.io,microsoft
 HOST-SUFFIX,azuredatabricks.net,microsoft
 HOST-SUFFIX,azuredevopslaunch.com,microsoft
 HOST-SUFFIX,azuredigitaltwin.com,microsoft
@@ -253,6 +254,7 @@ HOST-SUFFIX,ie9.com,microsoft
 HOST-SUFFIX,imaginecup.pl,microsoft
 HOST-SUFFIX,ingads.com,microsoft
 HOST-SUFFIX,insiderdevtour.com,microsoft
+HOST-SUFFIX,int-azure-api.net,microsoft
 HOST-SUFFIX,internetexplorer.co,microsoft
 HOST-SUFFIX,internetexplorer.com,microsoft
 HOST-SUFFIX,intunewiki.com,microsoft
@@ -602,6 +604,7 @@ HOST-SUFFIX,wbd.ms,microsoft
 HOST-SUFFIX,what-fan.net,microsoft
 HOST-SUFFIX,windows,microsoft
 HOST-SUFFIX,windows-int.net,microsoft
+HOST-SUFFIX,windows-ppe.net,microsoft
 HOST-SUFFIX,windows.com,microsoft
 HOST-SUFFIX,windows.net,microsoft
 HOST-SUFFIX,windows.nl,microsoft

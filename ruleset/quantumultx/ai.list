@@ -171,6 +171,7 @@ HOST-SUFFIX,gemma.ai,ai
 HOST-SUFFIX,generativeai.google,ai
 HOST-SUFFIX,generativelanguage.googleapis.com,ai
 HOST-SUFFIX,githubcopilot.com,ai
+HOST-SUFFIX,google.ai,ai
 HOST-SUFFIX,grazie.ai,ai
 HOST-SUFFIX,grazie.aws.intellij.net,ai
 HOST-SUFFIX,grok.com,ai

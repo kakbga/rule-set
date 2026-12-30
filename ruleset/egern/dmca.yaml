@@ -35,7 +35,6 @@ domain_set:
 - torrent.tracker.durukanbal.com
 - torrentclub.space
 - torrents.artixlinux.org
-- tr.abir.ga
 - tr.doogh.club
 - tr.qfruiti.in
 - tracker.alt.cx
@@ -692,6 +691,7 @@ domain_suffix_set:
 - totheglory.im
 - tp.m-team.cc.php
 - tr.abiir.top
+- tr.abir.ga
 - tr.back.re
 - tr.bangumi.moe
 - tr.btube3.com
@@ -715,6 +715,7 @@ domain_suffix_set:
 - tracker.0x.tf
 - tracker.1337x.org
 - tracker.23794.top
+- tracker.2550505.my
 - tracker.36dm.com
 - tracker.7471.top
 - tracker.aburaya.live
@@ -815,6 +816,7 @@ domain_suffix_set:
 - tracker.ilibr.org
 - tracker.imgoingto.icu
 - tracker.internetwarriors.net
+- tracker.iperson.xyz
 - tracker.ipv6tracker.ru
 - tracker.iriseden.eu
 - tracker.iriseden.fr

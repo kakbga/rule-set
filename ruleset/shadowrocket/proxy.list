@@ -11,6 +11,7 @@ DOMAIN,adblogger.vk.ru:@ads
 DOMAIN,adeventtracker.spotify.com:@ads
 DOMAIN,adfstat.yandex.ru:@ads
 DOMAIN,adobeereg.com
+DOMAIN,ads-api.twitter.com:@ads
 DOMAIN,ads-gate.wildberries.ru:@ads
 DOMAIN,ads-img.mozilla.org:@ads
 DOMAIN,ads-integration.rustore.ru:@ads
@@ -102,7 +103,6 @@ DOMAIN,courses.myecnu.org
 DOMAIN,crl.versign.net
 DOMAIN,databank.worldbank.org
 DOMAIN,datarouter.apps.netherrealm.com
-DOMAIN,dc.applicationinsights.azure.com:@telemetry
 DOMAIN,dc.services.visualstudio.com:@telemetry
 DOMAIN,deribit.cdn.prismic.io
 DOMAIN,deutschewelle.h-cdn.com
@@ -132,7 +132,6 @@ DOMAIN,informer.yandex.ru:@ads
 DOMAIN,licdn.cn.cdn20.com
 DOMAIN,link.theplatform.com
 DOMAIN,live-patreon-marketing.pantheonsite.io
-DOMAIN,live.applicationinsights.azure.com:@telemetry
 DOMAIN,log.strm.yandex.ru:@ads
 DOMAIN,loyalnost-adv.ozon.ru:@ads
 DOMAIN,marketing-info.wildberries.ru:@ads
@@ -227,6 +226,8 @@ DOMAIN,stats.dev.telega.info:@ads
 DOMAIN,stats.rustore.ru:@ads
 DOMAIN,stats.telega.info:@ads
 DOMAIN,stats.vk-portal.net:@ads
+DOMAIN,stats.wordpress.com:@telemetry
+DOMAIN,stats.wp.com:@telemetry
 DOMAIN,store.ui.com.cn
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,supercell.helpshift.com
@@ -10215,6 +10216,7 @@ DOMAIN-SUFFIX,getporn.tv
 DOMAIN-SUFFIX,getprintersupports.com
 DOMAIN-SUFFIX,getsafety.com
 DOMAIN-SUFFIX,getscorecash.com
+DOMAIN-SUFFIX,getsentry.com
 DOMAIN-SUFFIX,getsession.org
 DOMAIN-SUFFIX,getsexgames.com
 DOMAIN-SUFFIX,getsync.com
@@ -12779,6 +12781,7 @@ DOMAIN-SUFFIX,instgram.com
 DOMAIN-SUFFIX,institut-tibetain.org
 DOMAIN-SUFFIX,instituteofwar.org
 DOMAIN-SUFFIX,insuyo.xyz
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,intc.com
@@ -16642,6 +16645,7 @@ DOMAIN-SUFFIX,namethatporn.com
 DOMAIN-SUFFIX,namethatpornad.com
 DOMAIN-SUFFIX,namu.wiki
 DOMAIN-SUFFIX,nan-net.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nanopool.org
 DOMAIN-SUFFIX,nansen.ai
 DOMAIN-SUFFIX,nantobank.co.jp
@@ -19983,6 +19987,7 @@ DOMAIN-SUFFIX,regex101.com
 DOMAIN-SUFFIX,regiongold.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,registeridm.com
+DOMAIN-SUFFIX,regprivate.ru
 DOMAIN-SUFFIX,reimu.net
 DOMAIN-SUFFIX,reiporno.com
 DOMAIN-SUFFIX,relateiq.com
@@ -20706,6 +20711,9 @@ DOMAIN-SUFFIX,sensorynetworks.com
 DOMAIN-SUFFIX,sensualgirls.org
 DOMAIN-SUFFIX,sensualmothers.com
 DOMAIN-SUFFIX,sensueel.net
+DOMAIN-SUFFIX,sentry-cdn.com
+DOMAIN-SUFFIX,sentry.dev
+DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,senzuritv.net
 DOMAIN-SUFFIX,seo-dash.net
 DOMAIN-SUFFIX,seodirector.ai
@@ -21878,6 +21886,7 @@ DOMAIN-SUFFIX,starlink.com
 DOMAIN-SUFFIX,starott.com
 DOMAIN-SUFFIX,starp2p.com
 DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,starship-ent.com
 DOMAIN-SUFFIX,starsze.icu
 DOMAIN-SUFFIX,start.com
@@ -23822,6 +23831,7 @@ DOMAIN-SUFFIX,ustream.tv
 DOMAIN-SUFFIX,usvimosquito.com
 DOMAIN-SUFFIX,usvimosquitoproject.com
 DOMAIN-SUFFIX,utdstc.com
+DOMAIN-SUFFIX,utopia.cool
 DOMAIN-SUFFIX,utopianpal.com
 DOMAIN-SUFFIX,uug22.com
 DOMAIN-SUFFIX,uug23.com
@@ -24537,6 +24547,7 @@ DOMAIN-SUFFIX,vmwsalesrewards.com
 DOMAIN-SUFFIX,vmwservices.com
 DOMAIN-SUFFIX,vmwxw.com
 DOMAIN-SUFFIX,vnanchoi.ca
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vnet.link
 DOMAIN-SUFFIX,vnware.net
 DOMAIN-SUFFIX,voa.gov
@@ -25304,6 +25315,7 @@ DOMAIN-SUFFIX,willyporn.com
 DOMAIN-SUFFIX,wilsoncenter.org
 DOMAIN-SUFFIX,wimpmusic.com
 DOMAIN-SUFFIX,windows-int.net
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windows.net
 DOMAIN-SUFFIX,windows.nl
