@@ -682,11 +682,31 @@ jobs:
 
       - name: Download and unzip `mihomo core`
         run: |
-          mihomo_version=$(curl -fsSL https://github.com/MetaCubeX/mihomo/releases/download/Prerelease-Alpha/version.txt)
+          set -euo pipefail
 
-          wget "https://github.com/MetaCubeX/mihomo/releases/download/Prerelease-Alpha/mihomo-linux-amd64-v3-${mihomo_version}.gz" -O - | gzip -d > ./mihomo
+          mihomo_version=$(curl -fsSL --retry 3 --retry-delay 2 --retry-all-errors \
+              https://github.com/MetaCubeX/mihomo/releases/download/Prerelease-Alpha/version.txt | tr -d '\r\n')
+          alpha_url="https://github.com/MetaCubeX/mihomo/releases/download/Prerelease-Alpha/mihomo-linux-amd64-v3-${mihomo_version}.gz"
 
+          if curl -fsSIL "$alpha_url" > /dev/null; then
+              mihomo_url="$alpha_url"
+          else
+              echo "Prerelease-Alpha asset is not uploaded yet for ${mihomo_version}; falling back to the latest stable release."
+              latest_tag=$(curl -fsSI --retry 3 --retry-delay 2 --retry-all-errors \
+                  https://github.com/MetaCubeX/mihomo/releases/latest \
+                  | awk 'tolower($1) == "location:" {gsub(/\r/, "", $2); print $2; exit}' \
+                  | sed 's#.*/tag/##')
+              if [ -z "$latest_tag" ]; then
+                  echo "Failed to resolve latest stable mihomo release"
+                  exit 1
+              fi
+              mihomo_url="https://github.com/MetaCubeX/mihomo/releases/download/${latest_tag}/mihomo-linux-amd64-v3-${latest_tag}.gz"
+              echo "Using stable mihomo ${latest_tag}"
+          fi
+
+          curl -fsSL --retry 5 --retry-delay 3 --retry-all-errors "$mihomo_url" | gzip -dc > ./mihomo
           chmod +x ./mihomo
+          ./mihomo -v
 
       - name: Generate mihomo mrs
         run: |
