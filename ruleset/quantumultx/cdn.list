@@ -1897,7 +1897,6 @@ HOST,ftp-gnu-org.ip-connect.vn.ua,cdn
 HOST,ftp-nyc.osuosl.org,cdn
 HOST,ftp-osl.osuosl.org,cdn
 HOST,ftp-stud.hs-esslingen.de,cdn
-HOST,ftp.acc.umu.se,cdn
 HOST,ftp.agdsn.de,cdn
 HOST,ftp.agh.edu.pl,cdn
 HOST,ftp.aha.ru,cdn
@@ -4704,6 +4703,7 @@ HOST,wac-cdn.atlassian.com,cdn
 HOST,waitlisted.co,cdn
 HOST,wall-ui-cdn.p.aws.economist.com,cdn
 HOST,wandi-6402.kxcdn.com,cdn
+HOST,watch.tableplus.com,cdn
 HOST,wcpstatic.microsoft.com,cdn
 HOST,wctour-images.worldchess.com,cdn
 HOST,weather.istatmenus.app,cdn
@@ -5439,6 +5439,7 @@ HOST-SUFFIX,fsmg.org.nz,cdn
 HOST-SUFFIX,fsvod1.com,cdn
 HOST-SUFFIX,ftcdn.net,cdn
 HOST-SUFFIX,ftp-master.debian.org,cdn
+HOST-SUFFIX,ftp.acc.umu.se,cdn
 HOST-SUFFIX,ftp.debian.org,cdn
 HOST-SUFFIX,ftp2.de.debian.org,cdn
 HOST-SUFFIX,futurecdn.net,cdn
